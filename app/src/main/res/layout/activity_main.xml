@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/pet_background">
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/nav_host_fragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"/>
+    <LinearLayout
+        android:id="@+id/sessionPanel"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="32dp">
+        <ImageView
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:background="@drawable/bg_pet_brand_mark"
+            android:importantForAccessibility="no"
+            android:padding="18dp"
+            android:src="@drawable/ic_pet_care"
+            app:tint="@color/pet_primary"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="PetStore"
+            android:textAppearance="@style/PetBrandTitle"/>
+        <com.google.android.material.progressindicator.CircularProgressIndicator
+            android:id="@+id/sessionProgress"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="24dp"
+            android:contentDescription="Đang mở PetStore"
+            android:indeterminate="true"
+            app:indicatorSize="36dp"
+            app:trackThickness="3dp"/>
+        <TextView
+            android:id="@+id/sessionError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:accessibilityLiveRegion="polite"
+            android:gravity="center"
+            android:text="Chưa xác minh được tài khoản. Kiểm tra kết nối rồi thử lại."
+            android:textAppearance="@style/PetBody"
+            android:visibility="gone"/>
+        <LinearLayout
+            android:id="@+id/sessionActions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnRetrySession"
+                style="@style/Widget.PetStore.Action"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Thử lại"/>
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSessionSignIn"
+                style="@style/Widget.PetStore.DangerOutline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Đăng nhập lại"/>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

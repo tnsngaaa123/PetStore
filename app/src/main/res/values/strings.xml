@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Pet Store</string>
+    <string name="view_cart">Xem giỏ hàng</string>
+    <string name="map_unavailable">Chưa mở được chỉ đường. Hãy kiểm tra ứng dụng bản đồ hoặc trình duyệt trên máy.</string>
+</resources>

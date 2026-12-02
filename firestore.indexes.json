@@ -1,0 +1,9 @@
+{
+  "indexes": [],
+  "fieldOverrides": [
+    { "collectionGroup": "Users", "fieldPath": "avatarBase64", "indexes": [] },
+    { "collectionGroup": "Products", "fieldPath": "imageUrl", "indexes": [] },
+    { "collectionGroup": "pet_records", "fieldPath": "imageUrl", "indexes": [] },
+    { "collectionGroup": "Orders", "fieldPath": "items", "indexes": [] }
+  ]
+}

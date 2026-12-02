@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.PetStore" parent="Base.Theme.PetStore">
+        <item name="android:windowLightNavigationBar">@bool/pet_light_system_bars</item>
+    </style>
+</resources>

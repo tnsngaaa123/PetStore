@@ -1,0 +1,406 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <style name="Base.Theme.PetStore" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorAccent">@color/pet_primary</item>
+        <item name="android:colorAccent">@color/pet_primary</item>
+        <item name="colorPrimary">@color/pet_primary</item>
+        <item name="colorOnPrimary">@color/pet_on_primary</item>
+        <item name="colorPrimaryContainer">@color/pet_container</item>
+        <item name="colorOnPrimaryContainer">@color/pet_on_container</item>
+        <item name="colorSecondary">@color/pet_primary</item>
+        <item name="colorOnSecondary">@color/pet_on_primary</item>
+        <item name="colorSecondaryContainer">@color/pet_container</item>
+        <item name="colorOnSecondaryContainer">@color/pet_on_container</item>
+        <item name="colorTertiary">@color/pet_violet</item>
+        <item name="colorOnTertiary">@color/pet_on_violet</item>
+        <item name="colorTertiaryContainer">@color/pet_violet_container</item>
+        <item name="colorOnTertiaryContainer">@color/pet_violet</item>
+        <item name="colorSurface">@color/pet_surface</item>
+        <item name="colorSurfaceVariant">@color/pet_surface_warm</item>
+        <item name="colorSurfaceContainer">@color/pet_surface_warm</item>
+        <item name="colorSurfaceContainerHigh">@color/pet_surface</item>
+        <item name="colorOnSurface">@color/pet_text</item>
+        <item name="colorOnSurfaceVariant">@color/pet_text_secondary</item>
+        <item name="colorOutline">@color/pet_outline_strong</item>
+        <item name="colorOutlineVariant">@color/pet_outline</item>
+        <item name="colorError">@color/pet_error</item>
+        <item name="colorOnError">@color/pet_on_error</item>
+        <item name="colorErrorContainer">@color/pet_error_container</item>
+        <item name="colorOnErrorContainer">@color/pet_on_error_container</item>
+        <item name="android:colorBackground">@color/pet_background</item>
+        <item name="android:windowBackground">@color/pet_background</item>
+        <item name="android:statusBarColor">@color/pet_header_end</item>
+        <item name="android:navigationBarColor">@color/pet_surface</item>
+        <item name="android:textColorPrimary">@color/pet_text</item>
+        <item name="android:textColorSecondary">@color/pet_text_secondary</item>
+        <item name="android:windowLightStatusBar">@bool/pet_light_system_bars</item>
+        <item name="android:fontFamily">@font/pet_type</item>
+        <item name="fontFamily">@font/pet_type</item>
+        <item name="textAppearanceBodyLarge">@style/PetBodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/PetBody</item>
+        <item name="textAppearanceBodySmall">@style/PetBodySmall</item>
+        <item name="textAppearanceTitleLarge">@style/PetScreenTitle</item>
+        <item name="textAppearanceTitleMedium">@style/PetSectionTitle</item>
+        <item name="textAppearanceTitleSmall">@style/PetLabelLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/PetPageTitle</item>
+        <item name="textAppearanceLabelLarge">@style/PetLabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/PetNavLabel</item>
+        <item name="textAppearanceLabelSmall">@style/PetBodySmall</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.PetStore.Dialog</item>
+        <item name="materialButtonStyle">@style/Widget.PetStore.Action</item>
+        <item name="textInputStyle">@style/Widget.PetStore.Field</item>
+        <item name="android:textAppearanceButton">@style/PetButtonText</item>
+    </style>
+    <style name="CustomOrangeChip" parent="Widget.Material3.Chip.Filter">
+        <item name="android:textColor">@color/chip_text_color</item>
+        <item name="chipBackgroundColor">@color/chip_bg_color</item>
+        <item name="chipStrokeColor">@color/pet_outline</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="ensureMinTouchTargetSize">true</item>
+        <item name="chipMinHeight">36dp</item>
+        <item name="android:textAppearance">@style/PetLabelLarge</item>
+    </style>
+    <style name="Base.PetScreenTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textColor">@color/pet_text</item>
+        <item name="android:fontFamily">@font/pet_type_700</item>
+        <item name="fontFamily">@font/pet_type_700</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+    <style name="Base.PetPageTitle" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textColor">@color/pet_text</item>
+        <item name="android:fontFamily">@font/pet_type_700</item>
+        <item name="fontFamily">@font/pet_type_700</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">27sp</item>
+        <item name="android:letterSpacing">-0.025</item>
+    </style>
+    <style name="Base.PetSectionTitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">@color/pet_text</item>
+        <item name="android:fontFamily">@font/pet_type_700</item>
+        <item name="fontFamily">@font/pet_type_700</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="PetBody" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/pet_text_secondary</item>
+        <item name="android:fontFamily">@font/pet_type_400</item>
+        <item name="fontFamily">@font/pet_type_400</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    <style name="PetBodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/pet_type_400</item>
+        <item name="fontFamily">@font/pet_type_400</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/pet_text</item>
+    </style>
+    <style name="PetBodySmall" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/pet_type_400</item>
+        <item name="fontFamily">@font/pet_type_400</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/pet_text_secondary</item>
+    </style>
+    <style name="PetLabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/pet_type_600</item>
+        <item name="fontFamily">@font/pet_type_600</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/pet_text</item>
+    </style>
+    <style name="PetNavLabel" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">11sp</item>
+        <item name="android:fontFamily">@font/pet_type_600</item>
+        <item name="fontFamily">@font/pet_type_600</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/pet_text</item>
+    </style>
+    <style name="Widget.PetStore.Action" parent="Widget.PetStore.ButtonBase">
+        <item name="android:textColor">@color/pet_action_text</item>
+        <item name="iconTint">@color/pet_action_text</item>
+        <item name="backgroundTint">@color/pet_action_bg</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+    <style name="Widget.PetStore.Secondary" parent="Widget.PetStore.ButtonBase">
+        <item name="android:textColor">@color/pet_brand_text</item>
+        <item name="iconTint">@color/pet_brand_text</item>
+        <item name="backgroundTint">@android:color/transparent</item>
+        <item name="strokeColor">@color/pet_brand_stroke</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+    <style name="Widget.PetStore.Card" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">@color/pet_surface</item>
+        <item name="cardCornerRadius">@dimen/pet_radius_card</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/pet_outline</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+    <style name="Widget.PetStore.Field" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/pet_surface</item>
+        <item name="boxCornerRadiusTopStart">@dimen/pet_radius_field</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/pet_radius_field</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/pet_radius_field</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/pet_radius_field</item>
+        <item name="boxStrokeColor">@color/pet_field_stroke</item>
+        <item name="android:textColorHint">@color/pet_text_secondary</item>
+        <item name="helperTextTextAppearance">@style/PetBodySmall</item>
+        <item name="hintAnimationEnabled">false</item>
+        <item name="hintTextAppearance">@style/PetFieldLabel</item>
+        <item name="errorTextAppearance">@style/PetBodySmall</item>
+        <item name="errorTextColor">@color/pet_error</item>
+        <item name="helperTextTextColor">@color/pet_text_secondary</item>
+        <item name="endIconTint">@color/pet_text_secondary</item>
+        <item name="placeholderTextAppearance">@style/PetInput</item>
+        <item name="counterTextAppearance">@style/PetCaption</item>
+        <item name="counterOverflowTextAppearance">@style/PetCaption</item>
+        <item name="counterTextColor">@color/pet_text_secondary</item>
+        <item name="counterOverflowTextColor">@color/pet_error</item>
+    </style>
+    <style name="ThemeOverlay.PetStore.HomeNavigation" parent="">
+        <item name="motionDurationMedium4">220</item>
+    </style>
+    <style name="Widget.PetStore.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/pet_container</item>
+    </style>
+    <style name="ThemeOverlay.PetStore.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="android:fontFamily">@font/pet_type</item>
+        <item name="fontFamily">@font/pet_type</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.PetStore.Dialog</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.PetStore.DialogAction</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.PetStore.DialogAction</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.PetStore.DialogAction</item>
+        <item name="materialAlertDialogTitleTextStyle">@style/Widget.PetStore.DialogTitle</item>
+        <item name="materialAlertDialogBodyTextStyle">@style/Widget.PetStore.DialogBody</item>
+    </style>
+    <style name="ShapeAppearanceOverlay.PetStore.Dialog" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/pet_radius_dialog</item>
+    </style>
+    <style name="Widget.PetStore.DialogTitle" parent="MaterialAlertDialog.Material3.Title.Text">
+        <item name="android:textAppearance">@style/PetScreenTitle</item>
+        <item name="android:fontFamily">@font/pet_type_700</item>
+        <item name="android:textColor">@color/pet_text</item>
+    </style>
+    <style name="Widget.PetStore.DialogBody" parent="MaterialAlertDialog.Material3.Body.Text">
+        <item name="android:textAppearance">@style/PetBody</item>
+        <item name="android:fontFamily">@font/pet_type_400</item>
+        <item name="android:textColor">@color/pet_text_secondary</item>
+    </style>
+    <style name="PetScreenTitle" parent="Base.PetScreenTitle"/>
+    <style name="PetPageTitle" parent="Base.PetPageTitle"/>
+    <style name="PetSectionTitle" parent="Base.PetSectionTitle"/>
+    <style name="Theme.PetStore" parent="Base.Theme.PetStore"/>
+    <style name="PetButtonText" parent="PetLabelLarge">
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">@font/pet_type_600</item>
+        <item name="fontFamily">@font/pet_type_600</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/pet_on_primary</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="PetInput" parent="PetBodyLarge">
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@font/pet_type_400</item>
+        <item name="fontFamily">@font/pet_type_400</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/pet_text</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="PetItemTitle" parent="PetLabelLarge">
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">@font/pet_type_600</item>
+        <item name="fontFamily">@font/pet_type_600</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/pet_text</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="PetFieldLabel" parent="PetLabelLarge">
+        <item name="android:textSize">13sp</item>
+        <item name="android:fontFamily">@font/pet_type_600</item>
+        <item name="fontFamily">@font/pet_type_600</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/pet_text_secondary</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="PetCaption" parent="PetBodySmall">
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">@font/pet_type_400</item>
+        <item name="fontFamily">@font/pet_type_400</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/pet_text_secondary</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="PetBadge" parent="PetLabelLarge">
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">@font/pet_type_600</item>
+        <item name="fontFamily">@font/pet_type_600</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/pet_text</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="PetPrice" parent="PetLabelLarge">
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@font/pet_type_700</item>
+        <item name="fontFamily">@font/pet_type_700</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/pet_primary</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="PetTotal" parent="Base.PetScreenTitle">
+        <item name="android:textSize">22sp</item>
+        <item name="android:fontFamily">@font/pet_type_700</item>
+        <item name="fontFamily">@font/pet_type_700</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/pet_primary</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="PetBrandTitle" parent="Base.PetPageTitle">
+        <item name="android:textSize">32sp</item>
+        <item name="android:fontFamily">@font/pet_type_700</item>
+        <item name="fontFamily">@font/pet_type_700</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/pet_primary</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="PetLink" parent="PetLabelLarge">
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">@font/pet_type_600</item>
+        <item name="fontFamily">@font/pet_type_600</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/pet_primary</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="PetStepper" parent="PetLabelLarge">
+        <item name="android:textSize">22sp</item>
+        <item name="android:fontFamily">@font/pet_type_600</item>
+        <item name="fontFamily">@font/pet_type_600</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/pet_primary</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="PetNotificationCount" parent="PetLabelLarge">
+        <item name="android:textSize">10sp</item>
+        <item name="android:fontFamily">@font/pet_type_700</item>
+        <item name="fontFamily">@font/pet_type_700</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/pet_on_error</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="Widget.PetStore.ButtonBase" parent="Widget.Material3.Button">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textAppearance">@style/PetButtonText</item>
+        <item name="android:fontFamily">@font/pet_type_600</item>
+        <item name="fontFamily">@font/pet_type_600</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:elevation">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="cornerRadius">@dimen/pet_radius_button</item>
+        <item name="iconSize">20dp</item>
+        <item name="iconPadding">8dp</item>
+        <item name="iconGravity">textStart</item>
+    </style>
+    <style name="Widget.PetStore.TextAction" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textAppearance">@style/PetButtonText</item>
+        <item name="android:fontFamily">@font/pet_type_600</item>
+        <item name="fontFamily">@font/pet_type_600</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:elevation">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="cornerRadius">@dimen/pet_radius_button</item>
+        <item name="iconSize">20dp</item>
+        <item name="iconPadding">8dp</item>
+        <item name="iconGravity">textStart</item>
+        <item name="android:textColor">@color/pet_brand_text</item>
+        <item name="iconTint">@color/pet_brand_text</item>
+        <item name="backgroundTint">@android:color/transparent</item>
+    </style>
+    <style name="Widget.PetStore.Stepper" parent="Widget.PetStore.TextAction">
+        <item name="android:textAppearance">@style/PetStepper</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:paddingStart">0dp</item>
+        <item name="android:paddingEnd">0dp</item>
+        <item name="android:paddingTop">0dp</item>
+        <item name="android:paddingBottom">0dp</item>
+    </style>
+    <style name="Widget.PetStore.ProfileLogout" parent="Widget.PetStore.Action">
+        <item name="android:textColor">@color/pet_on_danger_text</item>
+        <item name="iconTint">@color/pet_on_danger_text</item>
+        <item name="backgroundTint">@color/pet_danger_bg</item>
+    </style>
+    <style name="Widget.PetStore.Danger" parent="Widget.PetStore.TextAction">
+        <item name="android:textColor">@color/pet_danger_text</item>
+        <item name="iconTint">@color/pet_danger_text</item>
+    </style>
+    <style name="Widget.PetStore.DangerOutline" parent="Widget.PetStore.Danger"/>
+    <style name="Widget.PetStore.CompactDanger" parent="Widget.PetStore.Danger">
+        <item name="android:minHeight">48dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:paddingTop">6dp</item>
+        <item name="android:paddingBottom">6dp</item>
+    </style>
+    <style name="Widget.PetStore.DialogAction" parent="Widget.PetStore.TextAction">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:minWidth">64dp</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingBottom">10dp</item>
+    </style>
+    <style name="Widget.PetStore.Dropdown" parent="Widget.PetStore.Field">
+        <item name="endIconMode">dropdown_menu</item>
+    </style>
+    <style name="Widget.PetStore.CompactAction" parent="Widget.PetStore.Action">
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+    </style>
+    <style name="Widget.PetStore.CompactSecondary" parent="Widget.PetStore.Secondary">
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+    </style>
+</resources>

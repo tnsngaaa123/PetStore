@@ -1,0 +1,6648 @@
+{
+  "sources": {
+    "FCI": "https://www.fci.be/en/Nomenclature/",
+    "AKC": "https://www.akc.org/public-education/resources/general-tips-information/dog-breeds-sorted-groups/",
+    "UKC": "https://www.ukcdogs.com/breed-standards",
+    "VKA": "https://vka.vn/tai-van-ban/",
+    "TICA": "https://tica.org/ticas-breeds/browse-all-breeds/",
+    "TICA rules": "https://tica.org/wp-content/uploads/2024/03/Standing-Rules-Version-A-12-Feb-2026.pdf",
+    "CFA": "https://cfa.org/breeds/"
+  },
+  "breeds": [
+    {
+      "id": "tica-ab",
+      "species": "cat",
+      "name": "Abyssinian",
+      "label": "Mèo Abyssinian",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "tica-abt",
+      "species": "cat",
+      "name": "American Bobtail",
+      "label": "Mèo American Bobtail",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-abs",
+      "species": "cat",
+      "name": "American Bobtail Shorthair",
+      "label": "Mèo American Bobtail Shorthair",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-ac",
+      "species": "cat",
+      "name": "American Curl",
+      "label": "Mèo American Curl",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-acl",
+      "species": "cat",
+      "name": "American Curl Longhair",
+      "label": "Mèo American Curl Longhair",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-as",
+      "species": "cat",
+      "name": "American Shorthair",
+      "label": "Mèo American Shorthair",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-aw",
+      "species": "cat",
+      "name": "American Wirehair",
+      "label": "Mèo American Wirehair",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 12
+    },
+    {
+      "id": "tica-apl",
+      "species": "cat",
+      "name": "Aphrodite Longhair",
+      "label": "Mèo Aphrodite Longhair",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-aps",
+      "species": "cat",
+      "name": "Aphrodite Shorthair",
+      "label": "Mèo Aphrodite Shorthair",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-anl",
+      "species": "cat",
+      "name": "Asian Longhair",
+      "label": "Mèo Asian Longhair",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-ans",
+      "species": "cat",
+      "name": "Asian Shorthair",
+      "label": "Mèo Asian Shorthair",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-aum",
+      "species": "cat",
+      "name": "Australian Mist",
+      "label": "Mèo Australian Mist",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-ba",
+      "species": "cat",
+      "name": "Balinese",
+      "label": "Mèo Balinese",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-bg",
+      "species": "cat",
+      "name": "Bengal",
+      "label": "Mèo Bengal",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "tica-bgl",
+      "species": "cat",
+      "name": "Bengal Longhair",
+      "label": "Mèo Bengal Longhair",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-bi",
+      "species": "cat",
+      "name": "Birman",
+      "label": "Mèo Birman",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "tica-bo",
+      "species": "cat",
+      "name": "Bombay",
+      "label": "Mèo Bombay",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "tica-br",
+      "species": "cat",
+      "name": "Bristol",
+      "label": "Mèo Bristol",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-bl",
+      "species": "cat",
+      "name": "British Longhair",
+      "label": "Mèo Anh lông dài",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-bs",
+      "species": "cat",
+      "name": "British Shorthair",
+      "label": "Mèo Anh lông ngắn",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "tica-bu",
+      "species": "cat",
+      "name": "Burmese",
+      "label": "Mèo Burmese",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-bm",
+      "species": "cat",
+      "name": "Burmilla",
+      "label": "Mèo Burmilla",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 4
+    },
+    {
+      "id": "tica-bml",
+      "species": "cat",
+      "name": "Burmilla Longhair",
+      "label": "Mèo Burmilla Longhair",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-sp",
+      "species": "cat",
+      "name": "California Spangled",
+      "label": "Mèo California Spangled",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-ce",
+      "species": "cat",
+      "name": "Ceylon",
+      "label": "Mèo Ceylon",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-chy",
+      "species": "cat",
+      "name": "Chantilly",
+      "label": "Mèo Chantilly",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-cx",
+      "species": "cat",
+      "name": "Chartreux",
+      "label": "Mèo Chartreux",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-cu",
+      "species": "cat",
+      "name": "Chausie",
+      "label": "Mèo Chausie",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 16
+    },
+    {
+      "id": "tica-cb",
+      "species": "cat",
+      "name": "Cherubim",
+      "label": "Mèo Cherubim",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-ch",
+      "species": "cat",
+      "name": "Chinese Harlequin",
+      "label": "Mèo Chinese Harlequin",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "cfa-colorpoint-shorthair",
+      "species": "cat",
+      "name": "Colorpoint Shorthair",
+      "label": "Mèo Colorpoint Shorthair",
+      "aliases": [],
+      "registries": [
+        "CFA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-co",
+      "species": "cat",
+      "name": "Copper",
+      "label": "Mèo Copper",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-cr",
+      "species": "cat",
+      "name": "Cornish Rex",
+      "label": "Mèo Cornish Rex",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-cy",
+      "species": "cat",
+      "name": "Cymric",
+      "label": "Mèo Cymric",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 11
+    },
+    {
+      "id": "tica-cymric-tailed",
+      "species": "cat",
+      "name": "Cymric Tailed",
+      "label": "Mèo Cymric Tailed",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-dr",
+      "species": "cat",
+      "name": "Devon Rex",
+      "label": "Mèo Devon Rex",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-dsk",
+      "species": "cat",
+      "name": "Donskoy",
+      "label": "Mèo Donskoy",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-em",
+      "species": "cat",
+      "name": "Egyptian Mau",
+      "label": "Mèo Mau Ai Cập",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 33
+    },
+    {
+      "id": "tica-ubu",
+      "species": "cat",
+      "name": "European Burmese",
+      "label": "Mèo European Burmese",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-ush",
+      "species": "cat",
+      "name": "European Shorthair",
+      "label": "Mèo European Shorthair",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-es",
+      "species": "cat",
+      "name": "Exotic Shorthair",
+      "label": "Mèo Exotic Shorthair",
+      "aliases": [
+        "Exotic"
+      ],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-ger",
+      "species": "cat",
+      "name": "German Rex",
+      "label": "Mèo German Rex",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-hb",
+      "species": "cat",
+      "name": "Havana Brown",
+      "label": "Mèo Havana Brown",
+      "aliases": [
+        "Havana"
+      ],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-hg",
+      "species": "cat",
+      "name": "Highlander",
+      "label": "Mèo Highlander",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-hgs",
+      "species": "cat",
+      "name": "Highlander Shorthair",
+      "label": "Mèo Highlander Shorthair",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-hi",
+      "species": "cat",
+      "name": "Himalayan",
+      "label": "Mèo Himalayan",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-jb",
+      "species": "cat",
+      "name": "Japanese Bobtail",
+      "label": "Mèo Japanese Bobtail",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-jbl",
+      "species": "cat",
+      "name": "Japanese Bobtail Longhair",
+      "label": "Mèo Japanese Bobtail Longhair",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-km",
+      "species": "cat",
+      "name": "Khao Manee",
+      "label": "Mèo Khao Manee",
+      "aliases": [
+        "Khaomanee"
+      ],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-kt",
+      "species": "cat",
+      "name": "Korat",
+      "label": "Mèo Korat",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-kb",
+      "species": "cat",
+      "name": "Kurilian Bobtail",
+      "label": "Mèo Kurilian Bobtail",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-kbl",
+      "species": "cat",
+      "name": "Kurilian Bobtail Longhair",
+      "label": "Mèo Kurilian Bobtail Longhair",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-lp",
+      "species": "cat",
+      "name": "LaPerm",
+      "label": "Mèo LaPerm",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 11
+    },
+    {
+      "id": "tica-lps",
+      "species": "cat",
+      "name": "LaPerm Shorthair",
+      "label": "Mèo LaPerm Shorthair",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-ly",
+      "species": "cat",
+      "name": "Lykoi",
+      "label": "Mèo Lykoi",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-mc",
+      "species": "cat",
+      "name": "Maine Coon",
+      "label": "Mèo Maine Coon",
+      "aliases": [
+        "Maine Coon Cat"
+      ],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "tica-mcp",
+      "species": "cat",
+      "name": "Maine Coon Polydactyl",
+      "label": "Mèo Maine Coon Polydactyl",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-md",
+      "species": "cat",
+      "name": "Mandalay",
+      "label": "Mèo Mandalay",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-mx",
+      "species": "cat",
+      "name": "Manx",
+      "label": "Mèo Manx",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-manx-tailed",
+      "species": "cat",
+      "name": "Manx Tailed",
+      "label": "Mèo Manx Tailed",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-msl",
+      "species": "cat",
+      "name": "Minskin",
+      "label": "Mèo Minskin",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-mnt",
+      "species": "cat",
+      "name": "Minuet",
+      "label": "Mèo Minuet",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-mnl",
+      "species": "cat",
+      "name": "Minuet Longhair",
+      "label": "Mèo Minuet Longhair",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-minuet-talls",
+      "species": "cat",
+      "name": "Minuet Talls",
+      "label": "Mèo Minuet Talls",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-minuet-talls-longhair",
+      "species": "cat",
+      "name": "Minuet Talls Longhair",
+      "label": "Mèo Minuet Talls Longhair",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-mk",
+      "species": "cat",
+      "name": "Munchkin",
+      "label": "Mèo Munchkin",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-mkl",
+      "species": "cat",
+      "name": "Munchkin Longhair",
+      "label": "Mèo Munchkin Longhair",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-nb",
+      "species": "cat",
+      "name": "Nebelung",
+      "label": "Mèo Nebelung",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-nf",
+      "species": "cat",
+      "name": "Norwegian Forest Cat",
+      "label": "Mèo rừng Na Uy",
+      "aliases": [
+        "Norwegian Forest"
+      ],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-oc",
+      "species": "cat",
+      "name": "Ocicat",
+      "label": "Mèo Ocicat",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 16
+    },
+    {
+      "id": "tica-oa",
+      "species": "cat",
+      "name": "Ojos Azules",
+      "label": "Mèo Ojos Azules",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-oal",
+      "species": "cat",
+      "name": "Ojos Azules Longhair",
+      "label": "Mèo Ojos Azules Longhair",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-ol",
+      "species": "cat",
+      "name": "Oriental Longhair",
+      "label": "Mèo Oriental Longhair",
+      "aliases": [
+        "Javanese Cat",
+        "Oriental Long Hair"
+      ],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 32
+    },
+    {
+      "id": "tica-os",
+      "species": "cat",
+      "name": "Oriental Shorthair",
+      "label": "Mèo Oriental Shorthair",
+      "aliases": [
+        "Oriental Short Hair"
+      ],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-ps",
+      "species": "cat",
+      "name": "Persian",
+      "label": "Mèo Ba Tư",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "tica-pd",
+      "species": "cat",
+      "name": "Peterbald",
+      "label": "Mèo Peterbald",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-pb",
+      "species": "cat",
+      "name": "Pixiebob",
+      "label": "Mèo Pixiebob",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-pbl",
+      "species": "cat",
+      "name": "Pixiebob Longhair",
+      "label": "Mèo Pixiebob Longhair",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-rg",
+      "species": "cat",
+      "name": "RagaMuffin",
+      "label": "Mèo RagaMuffin",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-rd",
+      "species": "cat",
+      "name": "Ragdoll",
+      "label": "Mèo Ragdoll",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "tica-rf",
+      "species": "cat",
+      "name": "Ruffle",
+      "label": "Mèo Ruffle",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-rb",
+      "species": "cat",
+      "name": "Russian Blue",
+      "label": "Mèo Nga xanh",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "tica-sa",
+      "species": "cat",
+      "name": "Safari",
+      "label": "Mèo Safari",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-sv",
+      "species": "cat",
+      "name": "Savannah",
+      "label": "Mèo Savannah",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-sf",
+      "species": "cat",
+      "name": "Scottish Fold",
+      "label": "Mèo tai cụp Scotland",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-sfl",
+      "species": "cat",
+      "name": "Scottish Fold Longhair",
+      "label": "Mèo tai cụp Scotland lông dài",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-scs",
+      "species": "cat",
+      "name": "Scottish Straight",
+      "label": "Mèo Scottish Straight",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-sc",
+      "species": "cat",
+      "name": "Scottish Straight Longhair",
+      "label": "Mèo Scottish Straight Longhair",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-sr",
+      "species": "cat",
+      "name": "Selkirk Rex",
+      "label": "Mèo Selkirk Rex",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-srl",
+      "species": "cat",
+      "name": "Selkirk Rex Longhair",
+      "label": "Mèo Selkirk Rex Longhair",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-se",
+      "species": "cat",
+      "name": "Serengeti",
+      "label": "Mèo Serengeti",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-si",
+      "species": "cat",
+      "name": "Siamese",
+      "label": "Mèo Xiêm",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "tica-sb",
+      "species": "cat",
+      "name": "Siberian",
+      "label": "Mèo Siberian",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-sg",
+      "species": "cat",
+      "name": "Singapura",
+      "label": "Mèo Singapura",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 14
+    },
+    {
+      "id": "tica-sn",
+      "species": "cat",
+      "name": "Snowshoe",
+      "label": "Mèo Snowshoe",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-sk",
+      "species": "cat",
+      "name": "Sokoke",
+      "label": "Mèo Sokoke",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-so",
+      "species": "cat",
+      "name": "Somali",
+      "label": "Mèo Somali",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 16
+    },
+    {
+      "id": "tica-sx",
+      "species": "cat",
+      "name": "Sphynx",
+      "label": "Mèo Sphynx",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 36
+    },
+    {
+      "id": "tica-tr",
+      "species": "cat",
+      "name": "Tennessee Rex Longhair",
+      "label": "Mèo Tennessee Rex Longhair",
+      "aliases": [
+        "Tennessee Rex LH"
+      ],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-trs",
+      "species": "cat",
+      "name": "Tennessee Rex Shorthair",
+      "label": "Mèo Tennessee Rex Shorthair",
+      "aliases": [
+        "Tennessee Rex SH"
+      ],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-th",
+      "species": "cat",
+      "name": "Thai",
+      "label": "Mèo Thai",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-tf",
+      "species": "cat",
+      "name": "Tiffany",
+      "label": "Mèo Tiffany",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-to",
+      "species": "cat",
+      "name": "Tonkinese",
+      "label": "Mèo Tonkinese",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-tb",
+      "species": "cat",
+      "name": "Toybob",
+      "label": "Mèo Toybob",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-tbl",
+      "species": "cat",
+      "name": "Toybob Longhair",
+      "label": "Mèo Toybob Longhair",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-tg",
+      "species": "cat",
+      "name": "Toyger",
+      "label": "Mèo Toyger",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-ta",
+      "species": "cat",
+      "name": "Turkish Angora",
+      "label": "Mèo Turkish Angora",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-tv",
+      "species": "cat",
+      "name": "Turkish Van",
+      "label": "Mèo Turkish Van",
+      "aliases": [],
+      "registries": [
+        "TICA",
+        "CFA"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "tica-vw",
+      "species": "cat",
+      "name": "Vienna Woods",
+      "label": "Mèo Vienna Woods",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "tica-yc",
+      "species": "cat",
+      "name": "York Chocolate",
+      "label": "Mèo York Chocolate",
+      "aliases": [],
+      "registries": [
+        "TICA"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "fci-201",
+      "species": "dog",
+      "name": "Abruzzes And Maremma Shepherd Dog",
+      "label": "Chó Abruzzes And Maremma Shepherd Dog",
+      "aliases": [
+        "Cane Da Pastore Abruzzese Maremmano"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-186",
+      "species": "dog",
+      "name": "Affenpinscher",
+      "label": "Chó Affenpinscher",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-228",
+      "species": "dog",
+      "name": "Afghan Hound",
+      "label": "Chó Afghan Hound",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-7",
+      "species": "dog",
+      "name": "Airedale Terrier",
+      "label": "Chó Airedale Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-255",
+      "species": "dog",
+      "name": "Akita",
+      "label": "Chó Akita",
+      "aliases": [
+        "Japanese Akita Inu",
+        "Japanese Akitainu"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 3
+    },
+    {
+      "id": "akc-alaskankleekai",
+      "species": "dog",
+      "name": "Alaskan Klee Kai",
+      "label": "Chó Alaskan Klee Kai",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-243",
+      "species": "dog",
+      "name": "Alaskan Malamute",
+      "label": "Chó Alaska Malamute",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-254",
+      "species": "dog",
+      "name": "Alpine Dachsbracke",
+      "label": "Chó Alpine Dachsbracke",
+      "aliases": [
+        "Alpenländische Dachsbracke"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-344",
+      "species": "dog",
+      "name": "American Akita",
+      "label": "Chó American Akita",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "akc-americanbulldog",
+      "species": "dog",
+      "name": "American Bulldog",
+      "label": "Chó American Bulldog",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "ukc-americanbully",
+      "species": "dog",
+      "name": "American Bully",
+      "label": "Chó American Bully",
+      "aliases": [],
+      "registries": [
+        "UKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-167",
+      "species": "dog",
+      "name": "American Cocker Spaniel",
+      "label": "Chó American Cocker Spaniel",
+      "aliases": [
+        "Cocker Spaniel"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "akc-americanenglishcoonhound",
+      "species": "dog",
+      "name": "American English Coonhound",
+      "label": "Chó American English Coonhound",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "akc-americaneskimo",
+      "species": "dog",
+      "name": "American Eskimo Dog",
+      "label": "Chó American Eskimo Dog",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-303",
+      "species": "dog",
+      "name": "American Foxhound",
+      "label": "Chó American Foxhound",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "akc-americanhairlessterrier",
+      "species": "dog",
+      "name": "American Hairless Terrier",
+      "label": "Chó American Hairless Terrier",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "akc-americanleopardhound",
+      "species": "dog",
+      "name": "American Leopard Hound",
+      "label": "Chó American Leopard Hound",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "ukc-americanpitbullterrier",
+      "species": "dog",
+      "name": "American Pit Bull Terrier",
+      "label": "Chó American Pit Bull Terrier",
+      "aliases": [
+        "APBT",
+        "Pitbull"
+      ],
+      "registries": [
+        "UKC"
+      ],
+      "reference_photos": 22
+    },
+    {
+      "id": "fci-286",
+      "species": "dog",
+      "name": "American Staffordshire Terrier",
+      "label": "Chó American Staffordshire Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 16
+    },
+    {
+      "id": "fci-301",
+      "species": "dog",
+      "name": "American Water Spaniel",
+      "label": "Chó American Water Spaniel",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "akc-anatolianshepherd",
+      "species": "dog",
+      "name": "Anatolian Shepherd Dog",
+      "label": "Chó Anatolian Shepherd Dog",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-371",
+      "species": "dog",
+      "name": "Andalusian Terrier, Sherry Terrier",
+      "label": "Chó Andalusian Terrier, Sherry Terrier",
+      "aliases": [
+        "Ratonero Bodeguero Andaluz"
+      ],
+      "registries": [
+        "FCI provisional"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-375",
+      "species": "dog",
+      "name": "Appennine Hound - Italian Hare-Hunting Dog",
+      "label": "Chó Appennine Hound - Italian Hare-Hunting Dog",
+      "aliases": [
+        "Segugio Dell'Appennino"
+      ],
+      "registries": [
+        "FCI provisional"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-46",
+      "species": "dog",
+      "name": "Appenzell Cattle Dog",
+      "label": "Chó Appenzell Cattle Dog",
+      "aliases": [
+        "Appenzeller Sennenhund"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-20",
+      "species": "dog",
+      "name": "Ariegeois",
+      "label": "Chó Ariegeois",
+      "aliases": [],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-177",
+      "species": "dog",
+      "name": "Ariege Pointing Dog",
+      "label": "Chó Ariege Pointing Dog",
+      "aliases": [
+        "Braque De L'Ariège"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-28",
+      "species": "dog",
+      "name": "Artois Hound",
+      "label": "Chó Artois Hound",
+      "aliases": [
+        "Chien D'Artois"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-247",
+      "species": "dog",
+      "name": "Atlas Mountain Dog (Aidi)",
+      "label": "Chó Atlas Mountain Dog (Aidi)",
+      "aliases": [
+        "Aïdi (Chien De Montagne De L'Atlas)"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-287",
+      "species": "dog",
+      "name": "Australian Cattle Dog",
+      "label": "Chó Australian Cattle Dog",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 12
+    },
+    {
+      "id": "fci-293",
+      "species": "dog",
+      "name": "Australian Kelpie",
+      "label": "Chó Australian Kelpie",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 23
+    },
+    {
+      "id": "fci-342",
+      "species": "dog",
+      "name": "Australian Shepherd",
+      "label": "Chó Australian Shepherd",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 5
+    },
+    {
+      "id": "fci-351",
+      "species": "dog",
+      "name": "Australian Stumpy Tail Cattle Dog",
+      "label": "Chó Australian Stumpy Tail Cattle Dog",
+      "aliases": [],
+      "registries": [
+        "FCI provisional",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-8",
+      "species": "dog",
+      "name": "Australian Terrier",
+      "label": "Chó Australian Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-63",
+      "species": "dog",
+      "name": "Austrian Black And Tan Hound",
+      "label": "Chó Austrian Black And Tan Hound",
+      "aliases": [
+        "Brandlbracke - (Vieräugl)"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-64",
+      "species": "dog",
+      "name": "Austrian Pinscher",
+      "label": "Chó Austrian Pinscher",
+      "aliases": [
+        "Österreichischer Pinscher"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-180",
+      "species": "dog",
+      "name": "Auvergne Pointer",
+      "label": "Chó Auvergne Pointer",
+      "aliases": [
+        "Braque D'Auvergne"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-307",
+      "species": "dog",
+      "name": "Azawakh",
+      "label": "Chó Azawakh",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "vka-bacha",
+      "species": "dog",
+      "name": "Bac Ha Dog",
+      "label": "Chó Bắc Hà",
+      "aliases": [
+        "Bac Ha",
+        "Bắc Hà"
+      ],
+      "registries": [
+        "VKA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "dog-api-bakharwal",
+      "species": "dog",
+      "name": "Bakharwal Dog",
+      "label": "Chó Bakharwal Dog",
+      "aliases": [],
+      "registries": [
+        "Dog API"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "akc-barbadodaterceira",
+      "species": "dog",
+      "name": "Barbado da Terceira",
+      "label": "Chó Barbado da Terceira",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-43",
+      "species": "dog",
+      "name": "Basenji",
+      "label": "Chó Basenji",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-36",
+      "species": "dog",
+      "name": "Basset Fauve De Bretagne",
+      "label": "Chó Basset Fauve De Bretagne",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-163",
+      "species": "dog",
+      "name": "Basset Hound",
+      "label": "Chó Basset Hound",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 33
+    },
+    {
+      "id": "fci-217",
+      "species": "dog",
+      "name": "Bavarian Mountain Scent Hound",
+      "label": "Chó Bavarian Mountain Scent Hound",
+      "aliases": [
+        "Bayerischer Gebirgsschweisshund"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-161",
+      "species": "dog",
+      "name": "Beagle",
+      "label": "Chó Beagle",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "fci-290",
+      "species": "dog",
+      "name": "Beagle Harrier",
+      "label": "Chó Beagle Harrier",
+      "aliases": [
+        "Beagle-Harrier"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-271",
+      "species": "dog",
+      "name": "Bearded Collie",
+      "label": "Chó Bearded Collie",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-44",
+      "species": "dog",
+      "name": "Beauceron",
+      "label": "Chó Beauceron",
+      "aliases": [
+        "Beauce Sheepdog",
+        "Berger De Beauce",
+        "Berger de Beauce"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-9",
+      "species": "dog",
+      "name": "Bedlington Terrier",
+      "label": "Chó Bedlington Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "akc-belgianlaekenois",
+      "species": "dog",
+      "name": "Belgian Laekenois",
+      "label": "Chó Belgian Laekenois",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "akc-belgianmalinois",
+      "species": "dog",
+      "name": "Belgian Malinois",
+      "label": "Chó Béc-giê Bỉ Malinois",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "akc-belgiansheepdog",
+      "species": "dog",
+      "name": "Belgian Sheepdog",
+      "label": "Chó Belgian Sheepdog",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-15",
+      "species": "dog",
+      "name": "Belgian Shepherd Dog",
+      "label": "Chó Belgian Shepherd Dog",
+      "aliases": [
+        "Chien De Berger Belge"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "akc-belgiantervuren",
+      "species": "dog",
+      "name": "Belgian Tervuren",
+      "label": "Chó Belgian Tervuren",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 3
+    },
+    {
+      "id": "fci-194",
+      "species": "dog",
+      "name": "Bergamasco Sheepdog",
+      "label": "Chó Bergamasco Sheepdog",
+      "aliases": [
+        "Bergamasco",
+        "Bergamasco Shepherd Dog",
+        "Cane Da Pastore Bergamasco"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-176",
+      "species": "dog",
+      "name": "Berger Picard",
+      "label": "Chó Berger Picard",
+      "aliases": [
+        "Berger De Picardie",
+        "Picardy Sheepdog"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-45",
+      "species": "dog",
+      "name": "Bernese Mountain Dog",
+      "label": "Chó Bernese Mountain Dog",
+      "aliases": [
+        "Berner Sennenhund"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-215",
+      "species": "dog",
+      "name": "Bichon Frise",
+      "label": "Chó Bichon Frise",
+      "aliases": [
+        "Bichon A Poil Frise"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 10
+    },
+    {
+      "id": "akc-biewerterrier",
+      "species": "dog",
+      "name": "Biewer Terrier",
+      "label": "Chó Biewer Terrier",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-25",
+      "species": "dog",
+      "name": "Billy",
+      "label": "Chó Billy",
+      "aliases": [],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "fci-300",
+      "species": "dog",
+      "name": "Black And Tan Coonhound",
+      "label": "Chó Black And Tan Coonhound",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-327",
+      "species": "dog",
+      "name": "Black Russian Terrier",
+      "label": "Chó Black Russian Terrier",
+      "aliases": [
+        "Russian Black Terrier",
+        "Russkiy Tchiorny Terrier"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "fci-84",
+      "species": "dog",
+      "name": "Bloodhound",
+      "label": "Chó Bloodhound",
+      "aliases": [
+        "Chien De Saint Hubert"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-35",
+      "species": "dog",
+      "name": "Blue Gascony Basset",
+      "label": "Chó Blue Gascony Basset",
+      "aliases": [
+        "Basset Bleu De Gascogne"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-32",
+      "species": "dog",
+      "name": "Blue Gascony Griffon",
+      "label": "Chó Blue Gascony Griffon",
+      "aliases": [
+        "Griffon Bleu De Gascogne"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-106",
+      "species": "dog",
+      "name": "Blue Picardy Spaniel",
+      "label": "Chó Blue Picardy Spaniel",
+      "aliases": [
+        "Epagneul Bleu De Picardie"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "akc-bluetickcoonhound",
+      "species": "dog",
+      "name": "Bluetick Coonhound",
+      "label": "Chó Bluetick Coonhound",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "akc-boerboel",
+      "species": "dog",
+      "name": "Boerboel",
+      "label": "Chó Boerboel",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-364",
+      "species": "dog",
+      "name": "Bohemian Shepherd Dog",
+      "label": "Chó Bohemian Shepherd Dog",
+      "aliases": [
+        "Bohemian Shepherd",
+        "Chodský Pes"
+      ],
+      "registries": [
+        "FCI provisional",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-245",
+      "species": "dog",
+      "name": "Bohemian Wire-Haired Pointing Griffon",
+      "label": "Chó Bohemian Wire-Haired Pointing Griffon",
+      "aliases": [
+        "Ceský Fousek"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-196",
+      "species": "dog",
+      "name": "Bolognese",
+      "label": "Chó Bolognese",
+      "aliases": [
+        "Bologenese",
+        "Bolognese Dog"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-297",
+      "species": "dog",
+      "name": "Border Collie",
+      "label": "Chó Border Collie",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-10",
+      "species": "dog",
+      "name": "Border Terrier",
+      "label": "Chó Border Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-193",
+      "species": "dog",
+      "name": "Borzoi",
+      "label": "Chó Borzoi",
+      "aliases": [
+        "Borzoi - Russian Hunting Sighthound",
+        "Russkaya Psovaya Borzaya"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-355",
+      "species": "dog",
+      "name": "Bosnian And Herzegovinian - Croatian Shepherd Dog",
+      "label": "Chó Bosnian And Herzegovinian - Croatian Shepherd Dog",
+      "aliases": [
+        "Tornjak"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-155",
+      "species": "dog",
+      "name": "Bosnian Broken-Haired Hound - Called Barak",
+      "label": "Chó Bosnian Broken-Haired Hound - Called Barak",
+      "aliases": [
+        "Bosanski Ostrodlaki Gonic-Barak"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-140",
+      "species": "dog",
+      "name": "Boston Terrier",
+      "label": "Chó Boston Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 20
+    },
+    {
+      "id": "fci-171",
+      "species": "dog",
+      "name": "Bouvier Des Ardennes",
+      "label": "Chó Bouvier Des Ardennes",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-191",
+      "species": "dog",
+      "name": "Bouvier Des Flandres",
+      "label": "Chó Bouvier Des Flandres",
+      "aliases": [
+        "Bouvier Des Flandres-Vlaamse Koehond"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-144",
+      "species": "dog",
+      "name": "Boxer",
+      "label": "Chó Boxer",
+      "aliases": [
+        "Deutscher Boxer"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "akc-boykinspaniel",
+      "species": "dog",
+      "name": "Boykin Spaniel",
+      "label": "Chó Boykin Spaniel",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-179",
+      "species": "dog",
+      "name": "Braque de Bourbonnais",
+      "label": "Chó Braque de Bourbonnais",
+      "aliases": [
+        "Bourbonnais Pointing Dog",
+        "Braque Du Bourbonnais"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-134",
+      "species": "dog",
+      "name": "Braque Français Pyrénées",
+      "label": "Chó Braque Français Pyrénées",
+      "aliases": [
+        "Braque Francais Pyrenean",
+        "Braque Français - Type Pyrenees",
+        "French Pointing Dog - Pyrenean Type"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-374",
+      "species": "dog",
+      "name": "Brazilian Campeiro Bulldog",
+      "label": "Chó Brazilian Campeiro Bulldog",
+      "aliases": [
+        "Buldogue Campeiro"
+      ],
+      "registries": [
+        "FCI provisional"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-341",
+      "species": "dog",
+      "name": "Brazilian Terrier",
+      "label": "Chó Brazilian Terrier",
+      "aliases": [
+        "Terrier Brasileiro"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-275",
+      "species": "dog",
+      "name": "Brazilian Tracker",
+      "label": "Chó Brazilian Tracker",
+      "aliases": [
+        "Rastreador Brasileiro"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-113",
+      "species": "dog",
+      "name": "Briard",
+      "label": "Chó Briard",
+      "aliases": [
+        "Berger De Brie"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-19",
+      "species": "dog",
+      "name": "Briquet Griffon Vendeen",
+      "label": "Chó Briquet Griffon Vendeen",
+      "aliases": [],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-95",
+      "species": "dog",
+      "name": "Brittany",
+      "label": "Chó Brittany",
+      "aliases": [
+        "Brittany Spaniel",
+        "Epagneul Breton"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-315",
+      "species": "dog",
+      "name": "Broholmer",
+      "label": "Chó Broholmer",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-80",
+      "species": "dog",
+      "name": "Brussels Griffon",
+      "label": "Chó Brussels Griffon",
+      "aliases": [
+        "Griffon Bruxellois"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "fci-149",
+      "species": "dog",
+      "name": "Bulldog",
+      "label": "Chó Bulldog",
+      "aliases": [
+        "British Bulldog",
+        "English Bulldog"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 5
+    },
+    {
+      "id": "fci-157",
+      "species": "dog",
+      "name": "Bullmastiff",
+      "label": "Chó Bullmastiff",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-11",
+      "species": "dog",
+      "name": "Bull Terrier",
+      "label": "Chó Bull Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-90",
+      "species": "dog",
+      "name": "Burgos Pointing Dog",
+      "label": "Chó Burgos Pointing Dog",
+      "aliases": [
+        "Perdiguero De Burgos"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-4",
+      "species": "dog",
+      "name": "Cairn Terrier",
+      "label": "Chó Cairn Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "akc-calupoh",
+      "species": "dog",
+      "name": "Calupoh",
+      "label": "Chó Calupoh",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-273",
+      "species": "dog",
+      "name": "Canaan Dog",
+      "label": "Chó Canaan Dog",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-211",
+      "species": "dog",
+      "name": "Canadian Eskimo Dog",
+      "label": "Chó Canadian Eskimo Dog",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-329",
+      "species": "dog",
+      "name": "Canarian Warren Hound",
+      "label": "Chó Canarian Warren Hound",
+      "aliases": [
+        "Podenco Canario"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "akc-carolina",
+      "species": "dog",
+      "name": "Carolina Dog",
+      "label": "Chó Carolina Dog",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-170",
+      "species": "dog",
+      "name": "Castro Laboreiro Dog",
+      "label": "Chó Castro Laboreiro Dog",
+      "aliases": [
+        "Cão De Castro Laboreiro"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "akc-catahoulaleopard",
+      "species": "dog",
+      "name": "Catahoula Leopard Dog",
+      "label": "Chó Catahoula Leopard Dog",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-87",
+      "species": "dog",
+      "name": "Catalan Sheepdog",
+      "label": "Chó Catalan Sheepdog",
+      "aliases": [
+        "Gos D'Atura Català"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-328",
+      "species": "dog",
+      "name": "Caucasian Shepherd Dog",
+      "label": "Chó Caucasian Shepherd Dog",
+      "aliases": [
+        "Kavkazskaïa Ovtcharka"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-136",
+      "species": "dog",
+      "name": "Cavalier King Charles Spaniel",
+      "label": "Chó Cavalier King Charles Spaniel",
+      "aliases": [
+        "Cavalier King Charles"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-335",
+      "species": "dog",
+      "name": "Central Asian Shepherd Dog",
+      "label": "Chó Central Asian Shepherd Dog",
+      "aliases": [
+        "Central Asia Shepherd Dog",
+        "Sredneasiatskaya Ovtcharka"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-246",
+      "species": "dog",
+      "name": "Cesky Terrier",
+      "label": "Chó Cesky Terrier",
+      "aliases": [
+        "Ceský Terier",
+        "Czech Terrier"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-263",
+      "species": "dog",
+      "name": "Chesapeake Bay Retriever",
+      "label": "Chó Chesapeake Bay Retriever",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-218",
+      "species": "dog",
+      "name": "Chihuahua",
+      "label": "Chó Chihuahua",
+      "aliases": [
+        "Chihuahueño"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "fci-288",
+      "species": "dog",
+      "name": "Chinese Crested Dog",
+      "label": "Chó Chinese Crested Dog",
+      "aliases": [
+        "Chinese Crested"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-309",
+      "species": "dog",
+      "name": "Chinese Shar-Pei",
+      "label": "Chó Chinese Shar-Pei",
+      "aliases": [
+        "Shar Pei"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "akc-chinook",
+      "species": "dog",
+      "name": "Chinook",
+      "label": "Chó Chinook",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "dog-api-chippiparai",
+      "species": "dog",
+      "name": "Chippiparai",
+      "label": "Chó Chippiparai",
+      "aliases": [],
+      "registries": [
+        "Dog API"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "fci-205",
+      "species": "dog",
+      "name": "Chow Chow",
+      "label": "Chó Chow Chow",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-353",
+      "species": "dog",
+      "name": "Cimarrón Uruguayo",
+      "label": "Chó Cimarrón Uruguayo",
+      "aliases": [],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-199",
+      "species": "dog",
+      "name": "Cirneco dell'Etna",
+      "label": "Chó Cirneco dell'Etna",
+      "aliases": [
+        "Cirneco Dell’Etna",
+        "Cirneco of Etna"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-109",
+      "species": "dog",
+      "name": "Clumber Spaniel",
+      "label": "Chó Clumber Spaniel",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-62",
+      "species": "dog",
+      "name": "Coarse-Haired Styrian Hound",
+      "label": "Chó Coarse-Haired Styrian Hound",
+      "aliases": [
+        "Steirische Rauhhaarbracke"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-156",
+      "species": "dog",
+      "name": "Collie Rough",
+      "label": "Chó Collie Rough",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 3
+    },
+    {
+      "id": "fci-296",
+      "species": "dog",
+      "name": "Collie Smooth",
+      "label": "Chó Collie Smooth",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-376",
+      "species": "dog",
+      "name": "Colombian Fino Hound",
+      "label": "Chó Colombian Fino Hound",
+      "aliases": [
+        "Sabueso Fino Colombiano"
+      ],
+      "registries": [
+        "FCI provisional"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-369",
+      "species": "dog",
+      "name": "Continental Bulldog",
+      "label": "Chó Continental Bulldog",
+      "aliases": [],
+      "registries": [
+        "FCI provisional"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-283",
+      "species": "dog",
+      "name": "Coton De Tulear",
+      "label": "Chó Coton De Tulear",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 4
+    },
+    {
+      "id": "fci-277",
+      "species": "dog",
+      "name": "Croatian Sheepdog",
+      "label": "Chó Croatian Sheepdog",
+      "aliases": [
+        "Croatian Shepherd Dog",
+        "Hrvatski Ovcar"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-110",
+      "species": "dog",
+      "name": "Curly Coated Retriever",
+      "label": "Chó Curly Coated Retriever",
+      "aliases": [
+        "Curly-Coated Retriever"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-332",
+      "species": "dog",
+      "name": "Czechoslovakian Wolfdog",
+      "label": "Chó Czechoslovakian Wolfdog",
+      "aliases": [
+        "Ceskoslovenský Vlciak",
+        "Czechoslovakian Vlciak"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-148",
+      "species": "dog",
+      "name": "Dachshund",
+      "label": "Chó Lạp Xưởng",
+      "aliases": [
+        "Dachshunds",
+        "Teckel"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 16
+    },
+    {
+      "id": "fci-153",
+      "species": "dog",
+      "name": "Dalmatian",
+      "label": "Chó Dalmatian",
+      "aliases": [
+        "Dalmatinski Pas"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 2
+    },
+    {
+      "id": "fci-168",
+      "species": "dog",
+      "name": "Dandie Dinmont Terrier",
+      "label": "Chó Dandie Dinmont Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-356",
+      "species": "dog",
+      "name": "Danish-Swedish Farmdog",
+      "label": "Chó Danish-Swedish Farmdog",
+      "aliases": [
+        "Dansk-Svensk Gårdshund"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 4
+    },
+    {
+      "id": "fci-232",
+      "species": "dog",
+      "name": "Deutsch Stichelhaar",
+      "label": "Chó Deutsch Stichelhaar",
+      "aliases": [],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-143",
+      "species": "dog",
+      "name": "Doberman Pinscher",
+      "label": "Chó Doberman Pinscher",
+      "aliases": [
+        "Doberman",
+        "Dobermann"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-292",
+      "species": "dog",
+      "name": "Dogo Argentino",
+      "label": "Chó Dogo Argentino",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-116",
+      "species": "dog",
+      "name": "Dogue De Bordeaux",
+      "label": "Chó Dogue De Bordeaux",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-224",
+      "species": "dog",
+      "name": "Drentsche Partridge Dog",
+      "label": "Chó Drentsche Partridge Dog",
+      "aliases": [
+        "Drentsche Patrijshond"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-130",
+      "species": "dog",
+      "name": "Drever",
+      "label": "Chó Drever",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-223",
+      "species": "dog",
+      "name": "Dutch Shepherd Dog",
+      "label": "Chó Dutch Shepherd Dog",
+      "aliases": [
+        "Dutch Shepherd",
+        "Hollandse Herdershond"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-308",
+      "species": "dog",
+      "name": "Dutch Smoushond",
+      "label": "Chó Dutch Smoushond",
+      "aliases": [
+        "Hollandse Smoushond"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-305",
+      "species": "dog",
+      "name": "East Siberian Laika",
+      "label": "Chó East Siberian Laika",
+      "aliases": [
+        "Vostotchno-Sibirskaïa Laïka"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-5",
+      "species": "dog",
+      "name": "English Cocker Spaniel",
+      "label": "Chó English Cocker Spaniel",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-159",
+      "species": "dog",
+      "name": "English Foxhound",
+      "label": "Chó English Foxhound",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-2",
+      "species": "dog",
+      "name": "English Setter",
+      "label": "Chó English Setter",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "fci-125",
+      "species": "dog",
+      "name": "English Springer Spaniel",
+      "label": "Chó English Springer Spaniel",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-128",
+      "species": "dog",
+      "name": "English Toy Spaniel",
+      "label": "Chó English Toy Spaniel",
+      "aliases": [
+        "King Charles Spaniel"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-13",
+      "species": "dog",
+      "name": "English Toy Terrier (Black &Tan)",
+      "label": "Chó English Toy Terrier (Black &Tan)",
+      "aliases": [
+        "English Toy Terrier"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-47",
+      "species": "dog",
+      "name": "Entlebucher Mountain Dog",
+      "label": "Chó Entlebucher Mountain Dog",
+      "aliases": [
+        "Entlebuch Cattle Dog",
+        "Entlebucher Sennenhund"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-366",
+      "species": "dog",
+      "name": "Estonian Hound",
+      "label": "Chó Estonian Hound",
+      "aliases": [
+        "Eesti Hagijas"
+      ],
+      "registries": [
+        "FCI provisional"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-173",
+      "species": "dog",
+      "name": "Estrela Mountain Dog",
+      "label": "Chó Estrela Mountain Dog",
+      "aliases": [
+        "Cão Da Serra Da Estrela"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-291",
+      "species": "dog",
+      "name": "Eurasian",
+      "label": "Chó Eurasian",
+      "aliases": [
+        "Eurasier"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-66",
+      "species": "dog",
+      "name": "Fawn Brittany Griffon",
+      "label": "Chó Fawn Brittany Griffon",
+      "aliases": [
+        "Griffon Fauve De Bretagne"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-123",
+      "species": "dog",
+      "name": "Field Spaniel",
+      "label": "Chó Field Spaniel",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-225",
+      "species": "dog",
+      "name": "Fila Brasileiro",
+      "label": "Chó Fila Brasileiro",
+      "aliases": [],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-51",
+      "species": "dog",
+      "name": "Finnish Hound",
+      "label": "Chó Finnish Hound",
+      "aliases": [
+        "Suomenajokoira"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-189",
+      "species": "dog",
+      "name": "Finnish Lapphund",
+      "label": "Chó Finnish Lapphund",
+      "aliases": [
+        "Finnish Lapponian Dog",
+        "Suomenlapinkoira"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 2
+    },
+    {
+      "id": "fci-49",
+      "species": "dog",
+      "name": "Finnish Spitz",
+      "label": "Chó Finnish Spitz",
+      "aliases": [
+        "Suomenpystykorva"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-121",
+      "species": "dog",
+      "name": "Flat Coated Retriever",
+      "label": "Chó Flat Coated Retriever",
+      "aliases": [
+        "Flat-Coated Retriever"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-101",
+      "species": "dog",
+      "name": "French Bulldog",
+      "label": "Chó French Bulldog",
+      "aliases": [
+        "Bouledogue Français"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-133",
+      "species": "dog",
+      "name": "French Pointing Dog - Gascogne Type",
+      "label": "Chó French Pointing Dog - Gascogne Type",
+      "aliases": [
+        "Braque Français - Type Gascogne"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-175",
+      "species": "dog",
+      "name": "French Spaniel",
+      "label": "Chó French Spaniel",
+      "aliases": [
+        "Epagneul Français"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-219",
+      "species": "dog",
+      "name": "French Tricolour Hound",
+      "label": "Chó French Tricolour Hound",
+      "aliases": [
+        "Français Tricolore"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-105",
+      "species": "dog",
+      "name": "French Water Dog",
+      "label": "Chó French Water Dog",
+      "aliases": [
+        "Barbet"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "fci-316",
+      "species": "dog",
+      "name": "French White And Orange Hound",
+      "label": "Chó French White And Orange Hound",
+      "aliases": [
+        "Français Blanc Et Orange"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-220",
+      "species": "dog",
+      "name": "French White & Black Hound",
+      "label": "Chó French White & Black Hound",
+      "aliases": [
+        "Français Blanc Et Noir"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-21",
+      "species": "dog",
+      "name": "Gascon Saintongeois",
+      "label": "Chó Gascon Saintongeois",
+      "aliases": [],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-299",
+      "species": "dog",
+      "name": "German Hound",
+      "label": "Chó German Hound",
+      "aliases": [
+        "Deutsche Bracke"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-117",
+      "species": "dog",
+      "name": "German Longhaired Pointer",
+      "label": "Chó German Longhaired Pointer",
+      "aliases": [
+        "Deutsch Langhaar",
+        "German Long-Haired Pointing Dog"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 4
+    },
+    {
+      "id": "fci-184",
+      "species": "dog",
+      "name": "German Pinscher",
+      "label": "Chó German Pinscher",
+      "aliases": [
+        "Deutscher Pinscher"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-166",
+      "species": "dog",
+      "name": "German Shepherd Dog",
+      "label": "Chó Béc-giê Đức",
+      "aliases": [
+        "Alsatian",
+        "Deutscher Schäferhund",
+        "German Shepherd"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-119",
+      "species": "dog",
+      "name": "German Shorthaired Pointer",
+      "label": "Chó German Shorthaired Pointer",
+      "aliases": [
+        "Deutsch Kurzhaar",
+        "German Short- Haired Pointing Dog",
+        "German Short-Haired Pointing Dog"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "fci-104",
+      "species": "dog",
+      "name": "German Spaniel",
+      "label": "Chó German Spaniel",
+      "aliases": [
+        "Deutscher Wachtelhund"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-97",
+      "species": "dog",
+      "name": "German Spitz",
+      "label": "Chó German Spitz",
+      "aliases": [
+        "Deutscher Spitz"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-98",
+      "species": "dog",
+      "name": "German Wirehaired Pointer",
+      "label": "Chó German Wirehaired Pointer",
+      "aliases": [
+        "Deutsch Drahthaar",
+        "German Wire- Haired Pointing Dog",
+        "German Wire-Haired Pointing Dog"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-181",
+      "species": "dog",
+      "name": "Giant Schnauzer",
+      "label": "Chó Giant Schnauzer",
+      "aliases": [
+        "Riesenschnauzer"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-302",
+      "species": "dog",
+      "name": "Glen of Imaal Terrier",
+      "label": "Chó Glen of Imaal Terrier",
+      "aliases": [
+        "Irish Glen Of Imaal Terrier"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-111",
+      "species": "dog",
+      "name": "Golden Retriever",
+      "label": "Chó Golden Retriever",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-6",
+      "species": "dog",
+      "name": "Gordon Setter",
+      "label": "Chó Gordon Setter",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-33",
+      "species": "dog",
+      "name": "Grand Basset Griffon Vendeen",
+      "label": "Chó Grand Basset Griffon Vendeen",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-282",
+      "species": "dog",
+      "name": "Grand Griffon Vendeen",
+      "label": "Chó Grand Griffon Vendeen",
+      "aliases": [],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-322",
+      "species": "dog",
+      "name": "Great Anglo-French Tricolour Hound",
+      "label": "Chó Great Anglo-French Tricolour Hound",
+      "aliases": [
+        "Grand Anglo-Français Tricolore"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-323",
+      "species": "dog",
+      "name": "Great Anglo-French White And Black Hound",
+      "label": "Chó Great Anglo-French White And Black Hound",
+      "aliases": [
+        "Grand Anglo-Français Blanc Et Noir"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-324",
+      "species": "dog",
+      "name": "Great Anglo-French White & Orange Hound",
+      "label": "Chó Great Anglo-French White & Orange Hound",
+      "aliases": [
+        "Grand Anglo-Français Blanc Et Orange"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-235",
+      "species": "dog",
+      "name": "Great Dane",
+      "label": "Chó Great Dane",
+      "aliases": [
+        "Deutsche Dogge"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-58",
+      "species": "dog",
+      "name": "Greater Swiss Mountain Dog",
+      "label": "Chó Greater Swiss Mountain Dog",
+      "aliases": [
+        "Great Swiss Mountain Dog",
+        "Grosser Schweizer Sennenhund"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-22",
+      "species": "dog",
+      "name": "Great Gascony Blue",
+      "label": "Chó Great Gascony Blue",
+      "aliases": [
+        "Grand Bleu De Gascogne"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-137",
+      "species": "dog",
+      "name": "Great Pyrenees",
+      "label": "Chó Great Pyrenees",
+      "aliases": [
+        "Chien De Montagne Des Pyrenees",
+        "Chien de Montagne des Pyrénées",
+        "Pyrenean Mountain Dog"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "fci-274",
+      "species": "dog",
+      "name": "Greenland Dog",
+      "label": "Chó Greenland Dog",
+      "aliases": [
+        "Grønlandshund"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-158",
+      "species": "dog",
+      "name": "Greyhound",
+      "label": "Chó Greyhound",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-81",
+      "species": "dog",
+      "name": "Griffon Belge",
+      "label": "Chó Griffon Belge",
+      "aliases": [],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-17",
+      "species": "dog",
+      "name": "Griffon Nivernais",
+      "label": "Chó Griffon Nivernais",
+      "aliases": [],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-267",
+      "species": "dog",
+      "name": "Halden Hound",
+      "label": "Chó Halden Hound",
+      "aliases": [
+        "Haldenstøver"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-132",
+      "species": "dog",
+      "name": "Hamiltonstövare",
+      "label": "Chó Hamiltonstövare",
+      "aliases": [
+        "Hamiltonstovare"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-213",
+      "species": "dog",
+      "name": "Hanoverian Scent Hound",
+      "label": "Chó Hanoverian Scent Hound",
+      "aliases": [
+        "Hannoverscher Schweisshund",
+        "Hanoverian Scenthound"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-295",
+      "species": "dog",
+      "name": "Harrier",
+      "label": "Chó Harrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-250",
+      "species": "dog",
+      "name": "Havanese",
+      "label": "Chó Havanese",
+      "aliases": [
+        "Bichon Havanais"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 22
+    },
+    {
+      "id": "fci-214",
+      "species": "dog",
+      "name": "Hellenic Hound",
+      "label": "Chó Hellenic Hound",
+      "aliases": [
+        "Hellinikos Ichnilatis"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "vka-hmongbobtail",
+      "species": "dog",
+      "name": "Hmong Bobtail",
+      "label": "Chó H’Mông cộc đuôi",
+      "aliases": [
+        "Hmong Docked Tail Dog",
+        "H’Mông cộc đuôi"
+      ],
+      "registries": [
+        "VKA"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "fci-261",
+      "species": "dog",
+      "name": "Hokkaido",
+      "label": "Chó Hokkaido",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-190",
+      "species": "dog",
+      "name": "Hovawart",
+      "label": "Chó Hovawart",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-240",
+      "species": "dog",
+      "name": "Hungarian Greyhound",
+      "label": "Chó Hungarian Greyhound",
+      "aliases": [
+        "Magyar Agar"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "fci-266",
+      "species": "dog",
+      "name": "Hygen Hound",
+      "label": "Chó Hygen Hound",
+      "aliases": [
+        "Hygenhund"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-89",
+      "species": "dog",
+      "name": "Ibizan Podenco",
+      "label": "Chó Ibizan Podenco",
+      "aliases": [
+        "Ibizan Hound",
+        "Podenco Ibicenco"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-289",
+      "species": "dog",
+      "name": "Icelandic Sheepdog",
+      "label": "Chó Icelandic Sheepdog",
+      "aliases": [
+        "Íslenskur Fjárhundur"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "dog-api-indianpariah",
+      "species": "dog",
+      "name": "Indian Pariah Dog",
+      "label": "Chó Indian Pariah Dog",
+      "aliases": [],
+      "registries": [
+        "Dog API"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "dog-api-indianspitz",
+      "species": "dog",
+      "name": "Indian Spitz",
+      "label": "Chó Indian Spitz",
+      "aliases": [],
+      "registries": [
+        "Dog API"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "fci-330",
+      "species": "dog",
+      "name": "Irish Red And White Setter",
+      "label": "Chó Irish Red And White Setter",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-120",
+      "species": "dog",
+      "name": "Irish Setter",
+      "label": "Chó Irish Setter",
+      "aliases": [
+        "Irish Red Setter"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-139",
+      "species": "dog",
+      "name": "Irish Terrier",
+      "label": "Chó Irish Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-124",
+      "species": "dog",
+      "name": "Irish Water Spaniel",
+      "label": "Chó Irish Water Spaniel",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-160",
+      "species": "dog",
+      "name": "Irish Wolfhound",
+      "label": "Chó Irish Wolfhound",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-151",
+      "species": "dog",
+      "name": "Istrian Short-Haired Hound",
+      "label": "Chó Istrian Short-Haired Hound",
+      "aliases": [
+        "Istarski Kratkodlaki Gonic"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-152",
+      "species": "dog",
+      "name": "Istrian Wire-Haired Hound",
+      "label": "Chó Istrian Wire-Haired Hound",
+      "aliases": [
+        "Istarski Ostrodlaki Gonic"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-343",
+      "species": "dog",
+      "name": "Italian Cane Corso ",
+      "label": "Chó Italian Cane Corso ",
+      "aliases": [
+        "Cane Corso",
+        "Cane Corso Italiano",
+        "Italian Corso Dog"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-200",
+      "species": "dog",
+      "name": "Italian Greyhound",
+      "label": "Chó Italian Greyhound",
+      "aliases": [
+        "Italian Sighthound",
+        "Piccolo Levriero Italiano"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-202",
+      "species": "dog",
+      "name": "Italian Pointing Dog",
+      "label": "Chó Italian Pointing Dog",
+      "aliases": [
+        "Bracco Italiano"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-198",
+      "species": "dog",
+      "name": "Italian Rough-Haired Segugio",
+      "label": "Chó Italian Rough-Haired Segugio",
+      "aliases": [
+        "Segugio Italiano A Pelo Forte"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-337",
+      "species": "dog",
+      "name": "Italian Short-Haired Segugio",
+      "label": "Chó Italian Short-Haired Segugio",
+      "aliases": [
+        "Segugio Italiano A Pelo Raso"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-345",
+      "species": "dog",
+      "name": "Jack Russell Terrier",
+      "label": "Chó Jack Russell Terrier",
+      "aliases": [
+        "Russell Terrier"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 12
+    },
+    {
+      "id": "fci-103",
+      "species": "dog",
+      "name": "Jagdterrier",
+      "label": "Chó Jagdterrier",
+      "aliases": [
+        "Deutscher Jagdterrier",
+        "German Hunting Terrier"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-42",
+      "species": "dog",
+      "name": "Jämthund",
+      "label": "Chó Jämthund",
+      "aliases": [],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "fci-206",
+      "species": "dog",
+      "name": "Japanese Chin",
+      "label": "Chó Japanese Chin",
+      "aliases": [
+        "Chin"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "fci-262",
+      "species": "dog",
+      "name": "Japanese Spitz",
+      "label": "Chó Japanese Spitz",
+      "aliases": [
+        "Nihon Supittsu"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 6
+    },
+    {
+      "id": "fci-259",
+      "species": "dog",
+      "name": "Japanese Terrier",
+      "label": "Chó Japanese Terrier",
+      "aliases": [
+        "Nihon Teria"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-334",
+      "species": "dog",
+      "name": "Jindo",
+      "label": "Chó Jindo",
+      "aliases": [
+        "Korea Jindo Dog"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-317",
+      "species": "dog",
+      "name": "Kai Ken",
+      "label": "Chó Kai Ken",
+      "aliases": [
+        "Kai"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-331",
+      "species": "dog",
+      "name": "Kangal Shepherd Dog",
+      "label": "Chó Kangal Shepherd Dog",
+      "aliases": [
+        "Kangal Çoban Köpegi"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-48",
+      "species": "dog",
+      "name": "Karelian Bear Dog",
+      "label": "Chó Karelian Bear Dog",
+      "aliases": [
+        "Karelian Bearhound",
+        "Karjalankarhukoira"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-278",
+      "species": "dog",
+      "name": "Karst Shepherd Dog",
+      "label": "Chó Karst Shepherd Dog",
+      "aliases": [
+        "Kraski Ovcar"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-372",
+      "species": "dog",
+      "name": "Kazakh Tazy",
+      "label": "Chó Kazakh Tazy",
+      "aliases": [],
+      "registries": [
+        "FCI provisional"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "akc-keeshond",
+      "species": "dog",
+      "name": "Keeshond",
+      "label": "Chó Keeshond",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 33
+    },
+    {
+      "id": "fci-3",
+      "species": "dog",
+      "name": "Kerry Blue Terrier",
+      "label": "Chó Kerry Blue Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-362",
+      "species": "dog",
+      "name": "Kintamani-Bali Dog",
+      "label": "Chó Kintamani-Bali Dog",
+      "aliases": [
+        "Anjing Kintamani-Bali"
+      ],
+      "registries": [
+        "FCI provisional"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-318",
+      "species": "dog",
+      "name": "Kishu Ken",
+      "label": "Chó Kishu Ken",
+      "aliases": [
+        "Kishu"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "fci-102",
+      "species": "dog",
+      "name": "Kleiner Münsterländer",
+      "label": "Chó Kleiner Münsterländer",
+      "aliases": [],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "dog-api-kombai",
+      "species": "dog",
+      "name": "Kombai",
+      "label": "Chó Kombai",
+      "aliases": [],
+      "registries": [
+        "Dog API"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "fci-53",
+      "species": "dog",
+      "name": "Komondor",
+      "label": "Chó Komondor",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-192",
+      "species": "dog",
+      "name": "Kromfohrlander",
+      "label": "Chó Kromfohrlander",
+      "aliases": [
+        "Kromfohrländer"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-54",
+      "species": "dog",
+      "name": "Kuvasz",
+      "label": "Chó Kuvasz",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-122",
+      "species": "dog",
+      "name": "Labrador Retriever",
+      "label": "Chó Labrador Retriever",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-70",
+      "species": "dog",
+      "name": "Lakeland Terrier",
+      "label": "Chó Lakeland Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-360",
+      "species": "dog",
+      "name": "Lancashire Heeler",
+      "label": "Chó Lancashire Heeler",
+      "aliases": [],
+      "registries": [
+        "FCI provisional",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-226",
+      "species": "dog",
+      "name": "Landseer (European Continental Type)",
+      "label": "Chó Landseer (European Continental Type)",
+      "aliases": [
+        "Landseer (Europäisch-Kontinentaler Typ)"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-284",
+      "species": "dog",
+      "name": "Lapponian Herder",
+      "label": "Chó Lapponian Herder",
+      "aliases": [
+        "Lapinporokoira"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-118",
+      "species": "dog",
+      "name": "Large Munsterlander",
+      "label": "Chó Large Munsterlander",
+      "aliases": [
+        "Grosser Münsterländer Vorstehhund"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-145",
+      "species": "dog",
+      "name": "Leonberger",
+      "label": "Chó Leonberger",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "fci-227",
+      "species": "dog",
+      "name": "Lhasa Apso",
+      "label": "Chó Lhasa Apso",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-233",
+      "species": "dog",
+      "name": "Lowchen",
+      "label": "Chó Lowchen",
+      "aliases": [
+        "Little Lion Dog",
+        "Löwchen",
+        "Petit Chien Lion"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-378",
+      "species": "dog",
+      "name": "Macedonian Shepherd Dog Karaman",
+      "label": "Chó Macedonian Shepherd Dog Karaman",
+      "aliases": [],
+      "registries": [
+        "FCI provisional"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-249",
+      "species": "dog",
+      "name": "Majorca Mastiff",
+      "label": "Chó Majorca Mastiff",
+      "aliases": [
+        "Perro Dogo Mallorquín"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-321",
+      "species": "dog",
+      "name": "Majorca Shepherd Dog",
+      "label": "Chó Majorca Shepherd Dog",
+      "aliases": [
+        "Ca De Bestiar"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-65",
+      "species": "dog",
+      "name": "Maltese",
+      "label": "Chó Maltese",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-71",
+      "species": "dog",
+      "name": "Manchester Terrier",
+      "label": "Chó Manchester Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-264",
+      "species": "dog",
+      "name": "Mastiff",
+      "label": "Chó Mastiff",
+      "aliases": [
+        "English Mastiff"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 4
+    },
+    {
+      "id": "fci-325",
+      "species": "dog",
+      "name": "Medium-Sized Anglo-French Hound",
+      "label": "Chó Medium-Sized Anglo-French Hound",
+      "aliases": [
+        "Anglo-Français De Petite Venerie"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "fci-367",
+      "species": "dog",
+      "name": "Miniature American Shepherd",
+      "label": "Chó Miniature American Shepherd",
+      "aliases": [
+        "Mini American Shepherd"
+      ],
+      "registries": [
+        "FCI provisional",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-359",
+      "species": "dog",
+      "name": "Miniature Bull Terrier",
+      "label": "Chó Miniature Bull Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-185",
+      "species": "dog",
+      "name": "Miniature Pinscher",
+      "label": "Chó Phốc hươu",
+      "aliases": [
+        "Zwergpinscher"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "fci-183",
+      "species": "dog",
+      "name": "Miniature Schnauzer",
+      "label": "Chó Miniature Schnauzer",
+      "aliases": [
+        "Zwergschnauzer"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-279",
+      "species": "dog",
+      "name": "Montenegrin Mountain Hound",
+      "label": "Chó Montenegrin Mountain Hound",
+      "aliases": [
+        "Crnogorski Planinski Gonic"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "akc-mountaincur",
+      "species": "dog",
+      "name": "Mountain Cur",
+      "label": "Chó Mountain Cur",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "dog-api-mudholhound",
+      "species": "dog",
+      "name": "Mudhol Hound",
+      "label": "Chó Mudhol Hound",
+      "aliases": [],
+      "registries": [
+        "Dog API"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "fci-238",
+      "species": "dog",
+      "name": "Mudi",
+      "label": "Chó Mudi",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-197",
+      "species": "dog",
+      "name": "Neapolitan Mastiff",
+      "label": "Chó Neapolitan Mastiff",
+      "aliases": [
+        "Mastino Napoletano"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-314",
+      "species": "dog",
+      "name": "Nederlandse Kooikerhondje",
+      "label": "Chó Nederlandse Kooikerhondje",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-50",
+      "species": "dog",
+      "name": "Newfoundland",
+      "label": "Chó Newfoundland",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "fci-272",
+      "species": "dog",
+      "name": "Norfolk Terrier",
+      "label": "Chó Norfolk Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-34",
+      "species": "dog",
+      "name": "Norman Artesien Basset",
+      "label": "Chó Norman Artesien Basset",
+      "aliases": [
+        "Basset Artesien Normand"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-276",
+      "species": "dog",
+      "name": "Norrbottenspitz",
+      "label": "Chó Norrbottenspitz",
+      "aliases": [
+        "Norrbottenspets"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-237",
+      "species": "dog",
+      "name": "Norwegian Buhund",
+      "label": "Chó Norwegian Buhund",
+      "aliases": [
+        "Norsk Buhund"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 3
+    },
+    {
+      "id": "fci-242",
+      "species": "dog",
+      "name": "Norwegian Elkhound",
+      "label": "Chó Norwegian Elkhound",
+      "aliases": [
+        "Norsk Elghund Grå",
+        "Norwegian Elkhound Grey"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-268",
+      "species": "dog",
+      "name": "Norwegian Elkhound Black",
+      "label": "Chó Norwegian Elkhound Black",
+      "aliases": [
+        "Norsk Elghund Sort"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-203",
+      "species": "dog",
+      "name": "Norwegian Hound",
+      "label": "Chó Norwegian Hound",
+      "aliases": [
+        "Dunker"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "fci-265",
+      "species": "dog",
+      "name": "Norwegian Lundehund",
+      "label": "Chó Norwegian Lundehund",
+      "aliases": [
+        "Norsk Lundehund",
+        "Norwegian Lundhund"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-72",
+      "species": "dog",
+      "name": "Norwich Terrier",
+      "label": "Chó Norwich Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-312",
+      "species": "dog",
+      "name": "Nova Scotia Duck Tolling Retriever",
+      "label": "Chó Nova Scotia Duck Tolling Retriever",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-281",
+      "species": "dog",
+      "name": "Old Danish Pointing Dog",
+      "label": "Chó Old Danish Pointing Dog",
+      "aliases": [
+        "Gammel Dansk Hønsehund"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-16",
+      "species": "dog",
+      "name": "Old English Sheepdog",
+      "label": "Chó Old English Sheepdog",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-294",
+      "species": "dog",
+      "name": "Otterhound",
+      "label": "Chó Otterhound",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-77",
+      "species": "dog",
+      "name": "Papillon",
+      "label": "Chó Papillon",
+      "aliases": [
+        "Continental Toy Spaniel",
+        "Epagneul Nain Continental",
+        "Phalène"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-339",
+      "species": "dog",
+      "name": "Parson Russell Terrier",
+      "label": "Chó Parson Russell Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-207",
+      "species": "dog",
+      "name": "Pekingese",
+      "label": "Chó Bắc Kinh",
+      "aliases": [
+        "Pekinese",
+        "Peking Palasthund"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-310",
+      "species": "dog",
+      "name": "Peruvian Inca Orchid",
+      "label": "Chó Peruvian Inca Orchid",
+      "aliases": [
+        "Perro Sin Pelo Del Perú",
+        "Peruvian Hairless Dog"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-67",
+      "species": "dog",
+      "name": "Petit Basset Griffon Vendeen",
+      "label": "Chó Petit Basset Griffon Vendeen",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-82",
+      "species": "dog",
+      "name": "Petit Brabançon",
+      "label": "Chó Petit Brabançon",
+      "aliases": [],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-248",
+      "species": "dog",
+      "name": "Pharaoh Hound",
+      "label": "Chó Pharaoh Hound",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "vka-phuquocridgeback",
+      "species": "dog",
+      "name": "Phu Quoc Ridgeback",
+      "label": "Chó Xoáy Phú Quốc",
+      "aliases": [
+        "Phú Quốc",
+        "Vietnamese Ridgeback",
+        "Xoáy Phú Quốc"
+      ],
+      "registries": [
+        "VKA"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-108",
+      "species": "dog",
+      "name": "Picardy Spaniel",
+      "label": "Chó Picardy Spaniel",
+      "aliases": [
+        "Epagneul Picard"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "akc-plotthound",
+      "species": "dog",
+      "name": "Plott Hound",
+      "label": "Chó Plott Hound",
+      "aliases": [
+        "Plott"
+      ],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 2
+    },
+    {
+      "id": "fci-1",
+      "species": "dog",
+      "name": "Pointer",
+      "label": "Chó Pointer",
+      "aliases": [
+        "English Pointer"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-24",
+      "species": "dog",
+      "name": "Poitevin",
+      "label": "Chó Poitevin",
+      "aliases": [],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-333",
+      "species": "dog",
+      "name": "Polish Greyhound",
+      "label": "Chó Polish Greyhound",
+      "aliases": [
+        "Chart Polski"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-52",
+      "species": "dog",
+      "name": "Polish Hound",
+      "label": "Chó Polish Hound",
+      "aliases": [
+        "Ogar Polski"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-354",
+      "species": "dog",
+      "name": "Polish Hunting Dog",
+      "label": "Chó Polish Hunting Dog",
+      "aliases": [
+        "Gonczy Polski"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-251",
+      "species": "dog",
+      "name": "Polish Lowland Sheepdog",
+      "label": "Chó Polish Lowland Sheepdog",
+      "aliases": [
+        "Polski Owczarek Nizinny"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-252",
+      "species": "dog",
+      "name": "Polish Tatra Shepherd",
+      "label": "Chó Polish Tatra Shepherd",
+      "aliases": [
+        "Polski Owczarek Podhalanski"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "akc-pomeranian",
+      "species": "dog",
+      "name": "Pomeranian",
+      "label": "Chó Phốc sóc",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "fci-114",
+      "species": "dog",
+      "name": "Pont-Audemer Spaniel",
+      "label": "Chó Pont-Audemer Spaniel",
+      "aliases": [
+        "Epagneul De Pont-Audemer"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-172",
+      "species": "dog",
+      "name": "Poodle",
+      "label": "Chó Poodle",
+      "aliases": [
+        "Caniche",
+        "Poodle (Toy)"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 51
+    },
+    {
+      "id": "fci-30",
+      "species": "dog",
+      "name": "Porcelaine",
+      "label": "Chó Porcelaine",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "fci-94",
+      "species": "dog",
+      "name": "Portuguese Podengo",
+      "label": "Chó Portuguese Podengo",
+      "aliases": [
+        "Podengo Português",
+        "Portuguese Warren Hound",
+        "Portuguese Warren Hound - Portuguese Podengo",
+        "Portuguese Warren Hound-Portuguese Podengo"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "akc-portuguesepodengopequeno",
+      "species": "dog",
+      "name": "Portuguese Podengo Pequeno",
+      "label": "Chó Portuguese Podengo Pequeno",
+      "aliases": [
+        "Portuguese Podengo Small"
+      ],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-187",
+      "species": "dog",
+      "name": "Portuguese Pointer",
+      "label": "Chó Portuguese Pointer",
+      "aliases": [
+        "Perdigueiro Português",
+        "Portuguese Pointing Dog"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-93",
+      "species": "dog",
+      "name": "Portuguese Sheepdog",
+      "label": "Chó Portuguese Sheepdog",
+      "aliases": [
+        "Cão Da Serra De Aires"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-37",
+      "species": "dog",
+      "name": "Portuguese Water Dog",
+      "label": "Chó Portuguese Water Dog",
+      "aliases": [
+        "Cão De Água Português"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-154",
+      "species": "dog",
+      "name": "Posavatz Hound",
+      "label": "Chó Posavatz Hound",
+      "aliases": [
+        "Posavski Gonic"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-363",
+      "species": "dog",
+      "name": "Prague Ratter",
+      "label": "Chó Prague Ratter",
+      "aliases": [
+        "Prazsky Krysarik"
+      ],
+      "registries": [
+        "FCI provisional"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-346",
+      "species": "dog",
+      "name": "Presa Canario",
+      "label": "Chó Presa Canario",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-216",
+      "species": "dog",
+      "name": "Pudelpointer",
+      "label": "Chó Pudelpointer",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-253",
+      "species": "dog",
+      "name": "Pug",
+      "label": "Chó Pug",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "fci-55",
+      "species": "dog",
+      "name": "Puli",
+      "label": "Chó Puli",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-56",
+      "species": "dog",
+      "name": "Pumi",
+      "label": "Chó Pumi",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-92",
+      "species": "dog",
+      "name": "Pyrenean Mastiff",
+      "label": "Chó Pyrenean Mastiff",
+      "aliases": [
+        "Mastín Del Pirineo"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-138",
+      "species": "dog",
+      "name": "Pyrenean Sheepdog - Smooth Faced",
+      "label": "Chó Pyrenean Sheepdog - Smooth Faced",
+      "aliases": [
+        "Chien De Berger Des Pyrenees A Face Rase"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-141",
+      "species": "dog",
+      "name": "Pyrenean Shepherd",
+      "label": "Chó Pyrenean Shepherd",
+      "aliases": [
+        "Berger des Pyrénées à poil long",
+        "Chien De Berger Des Pyrenees A Poil Long",
+        "Long-Haired Pyrenean Sheepdog"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-96",
+      "species": "dog",
+      "name": "Rafeiro de Alentejo",
+      "label": "Chó Rafeiro de Alentejo",
+      "aliases": [
+        "Rafeiro Do Alentejo",
+        "Rafeiro Of Alentejo"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "dog-api-rajapalayam",
+      "species": "dog",
+      "name": "Rajapalayam",
+      "label": "Chó Rajapalayam",
+      "aliases": [],
+      "registries": [
+        "Dog API"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "akc-ratterrier",
+      "species": "dog",
+      "name": "Rat Terrier",
+      "label": "Chó Rat Terrier",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "akc-redbonecoonhound",
+      "species": "dog",
+      "name": "Redbone Coonhound",
+      "label": "Chó Redbone Coonhound",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-146",
+      "species": "dog",
+      "name": "Rhodesian Ridgeback",
+      "label": "Chó Rhodesian Ridgeback",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-298",
+      "species": "dog",
+      "name": "Romagna Water Dog",
+      "label": "Chó Romagna Water Dog",
+      "aliases": [
+        "Lagotto Romagnolo"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-357",
+      "species": "dog",
+      "name": "Romanian Bucovina Shepherd",
+      "label": "Chó Romanian Bucovina Shepherd",
+      "aliases": [
+        "Ciobanesc Românesc De Bucovina"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-350",
+      "species": "dog",
+      "name": "Romanian Carpathian Shepherd Dog",
+      "label": "Chó Romanian Carpathian Shepherd Dog",
+      "aliases": [
+        "Ciobanesc Românesc Carpatin",
+        "Romanian Carpathian Shepherd"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-349",
+      "species": "dog",
+      "name": "Romanian Mioritic Shepherd Dog",
+      "label": "Chó Romanian Mioritic Shepherd Dog",
+      "aliases": [
+        "Ciobanesc Românesc Mioritic"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-373",
+      "species": "dog",
+      "name": "Romanian Raven Shepherd Dog",
+      "label": "Chó Romanian Raven Shepherd Dog",
+      "aliases": [
+        "Ciobănesc Românesc Corb"
+      ],
+      "registries": [
+        "FCI provisional"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-147",
+      "species": "dog",
+      "name": "Rottweiler",
+      "label": "Chó Rottweiler",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-304",
+      "species": "dog",
+      "name": "Russian-European Laika",
+      "label": "Chó Russian-European Laika",
+      "aliases": [
+        "Russko-Evropeïskaïa Laïka"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-352",
+      "species": "dog",
+      "name": "Russian Toy",
+      "label": "Chó Russian Toy",
+      "aliases": [
+        "Russkiy Toy"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "akc-russiantsvetnayabolonka",
+      "species": "dog",
+      "name": "Russian Tsvetnaya Bolonka",
+      "label": "Chó Russian Tsvetnaya Bolonka",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-311",
+      "species": "dog",
+      "name": "Saarloos Wolfhond",
+      "label": "Chó Saarloos Wolfhond",
+      "aliases": [
+        "Saarlooswolfhond"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-61",
+      "species": "dog",
+      "name": "Saint Bernard",
+      "label": "Chó Saint Bernard",
+      "aliases": [
+        "Saint Bernard Dog",
+        "St. Bernard",
+        "St. Bernhardshund",
+        "St.Bernhardshund - Bernhardiner"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "fci-115",
+      "species": "dog",
+      "name": "Saint Germain Pointer",
+      "label": "Chó Saint Germain Pointer",
+      "aliases": [
+        "Braque Saint-Germain"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-340",
+      "species": "dog",
+      "name": "Saint Miguel Cattle Dog",
+      "label": "Chó Saint Miguel Cattle Dog",
+      "aliases": [
+        "Cão Fila De São Miguel"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-269",
+      "species": "dog",
+      "name": "Saluki",
+      "label": "Chó Saluki",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-212",
+      "species": "dog",
+      "name": "Samoyed",
+      "label": "Chó Samoyed",
+      "aliases": [
+        "Samoiedskaïa Sabaka"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "fci-313",
+      "species": "dog",
+      "name": "Schapendoes",
+      "label": "Chó Schapendoes",
+      "aliases": [
+        "Dutch Schapendoes",
+        "Nederlandse Schapendoes"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-131",
+      "species": "dog",
+      "name": "Schillerstövare",
+      "label": "Chó Schillerstövare",
+      "aliases": [],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-83",
+      "species": "dog",
+      "name": "Schipperke",
+      "label": "Chó Schipperke",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 16
+    },
+    {
+      "id": "fci-164",
+      "species": "dog",
+      "name": "Scottish Deerhound",
+      "label": "Chó Scottish Deerhound",
+      "aliases": [
+        "Deerhound"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-73",
+      "species": "dog",
+      "name": "Scottish Terrier",
+      "label": "Chó Scottish Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 33
+    },
+    {
+      "id": "fci-74",
+      "species": "dog",
+      "name": "Sealyham Terrier",
+      "label": "Chó Sealyham Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "akc-segugioitaliano",
+      "species": "dog",
+      "name": "Segugio Italiano",
+      "label": "Chó Segugio Italiano",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 2
+    },
+    {
+      "id": "fci-361",
+      "species": "dog",
+      "name": "Segugio Maremmano",
+      "label": "Chó Segugio Maremmano",
+      "aliases": [],
+      "registries": [
+        "FCI provisional"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-150",
+      "species": "dog",
+      "name": "Serbian Hound",
+      "label": "Chó Serbian Hound",
+      "aliases": [
+        "Srpski Gonic"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-229",
+      "species": "dog",
+      "name": "Serbian Tricolour Hound",
+      "label": "Chó Serbian Tricolour Hound",
+      "aliases": [
+        "Srpski Trobojni Gonic"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-88",
+      "species": "dog",
+      "name": "Shetland Sheepdog",
+      "label": "Chó Shetland Sheepdog",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-257",
+      "species": "dog",
+      "name": "Shiba Inu",
+      "label": "Chó Shiba Inu",
+      "aliases": [
+        "Shiba"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 33
+    },
+    {
+      "id": "fci-208",
+      "species": "dog",
+      "name": "Shih Tzu",
+      "label": "Chó Shih Tzu",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-319",
+      "species": "dog",
+      "name": "Shikoku",
+      "label": "Chó Shikoku",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-270",
+      "species": "dog",
+      "name": "Siberian Husky",
+      "label": "Chó Husky Siberia",
+      "aliases": [
+        "Husky"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-236",
+      "species": "dog",
+      "name": "Silky Terrier",
+      "label": "Chó Silky Terrier",
+      "aliases": [
+        "Australian Silky Terrier"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-75",
+      "species": "dog",
+      "name": "Skye Terrier",
+      "label": "Chó Skye Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-188",
+      "species": "dog",
+      "name": "Sloughi",
+      "label": "Chó Sloughi",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-142",
+      "species": "dog",
+      "name": "Slovakian Chuvach",
+      "label": "Chó Slovakian Chuvach",
+      "aliases": [
+        "Slovensky Cuvac",
+        "Slovenský Cuvac"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-244",
+      "species": "dog",
+      "name": "Slovakian Hound",
+      "label": "Chó Slovakian Hound",
+      "aliases": [
+        "Slovensky Kopov",
+        "Slovenský Kopov"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-320",
+      "species": "dog",
+      "name": "Slovakian Wirehaired Pointer",
+      "label": "Chó Slovakian Wirehaired Pointer",
+      "aliases": [
+        "Slovenský Hrubosrstý Stavac (Ohar)",
+        "Wirehaired Slovakian Pointer"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-129",
+      "species": "dog",
+      "name": "Smålandsstövare",
+      "label": "Chó Smålandsstövare",
+      "aliases": [],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-31",
+      "species": "dog",
+      "name": "Small Blue Gascony",
+      "label": "Chó Small Blue Gascony",
+      "aliases": [
+        "Petit Bleu De Gascogne"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "akc-smallmusterlanderpointer",
+      "species": "dog",
+      "name": "Small Münsterländer",
+      "label": "Chó Small Münsterländer",
+      "aliases": [
+        "Small Munsterlander",
+        "Small Musterlander Pointer"
+      ],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-60",
+      "species": "dog",
+      "name": "Small Swiss Hound",
+      "label": "Chó Small Swiss Hound",
+      "aliases": [
+        "Schweizer Niederlaufhund"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-12",
+      "species": "dog",
+      "name": "Smooth Fox Terrier",
+      "label": "Chó Smooth Fox Terrier",
+      "aliases": [
+        "Fox Terrier (Smooth)"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-40",
+      "species": "dog",
+      "name": "Soft Coated Wheaten Terrier",
+      "label": "Chó Soft Coated Wheaten Terrier",
+      "aliases": [
+        "Irish Soft Coated Wheaten Terrier",
+        "Wheaten Terrier"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 33
+    },
+    {
+      "id": "fci-326",
+      "species": "dog",
+      "name": "South Russian Shepherd Dog",
+      "label": "Chó South Russian Shepherd Dog",
+      "aliases": [
+        "Yuzhnorusskaya Ovcharka"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-285",
+      "species": "dog",
+      "name": "Spanish Greyhound",
+      "label": "Chó Spanish Greyhound",
+      "aliases": [
+        "Galgo Español"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-204",
+      "species": "dog",
+      "name": "Spanish Hound",
+      "label": "Chó Spanish Hound",
+      "aliases": [
+        "Sabueso Español"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-91",
+      "species": "dog",
+      "name": "Spanish Mastiff",
+      "label": "Chó Spanish Mastiff",
+      "aliases": [
+        "Mastín Español"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-336",
+      "species": "dog",
+      "name": "Spanish Water Dog",
+      "label": "Chó Spanish Water Dog",
+      "aliases": [
+        "Perro De Agua Español",
+        "Perro de Agua Español"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 6
+    },
+    {
+      "id": "fci-165",
+      "species": "dog",
+      "name": "Spinone Italiano",
+      "label": "Chó Spinone Italiano",
+      "aliases": [
+        "Italian Spinone"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-222",
+      "species": "dog",
+      "name": "Stabyhoun",
+      "label": "Chó Stabyhoun",
+      "aliases": [
+        "Stabijhoun"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-76",
+      "species": "dog",
+      "name": "Staffordshire Bull Terrier",
+      "label": "Chó Staffordshire Bull Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "fci-182",
+      "species": "dog",
+      "name": "Standard Schnauzer",
+      "label": "Chó Standard Schnauzer",
+      "aliases": [
+        "Schnauzer"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-127",
+      "species": "dog",
+      "name": "Sussex Spaniel",
+      "label": "Chó Sussex Spaniel",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-135",
+      "species": "dog",
+      "name": "Swedish Lapphund",
+      "label": "Chó Swedish Lapphund",
+      "aliases": [
+        "Svensk Lapphund"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-14",
+      "species": "dog",
+      "name": "Swedish Vallhund",
+      "label": "Chó Swedish Vallhund",
+      "aliases": [
+        "Västgötaspets"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-59",
+      "species": "dog",
+      "name": "Swiss Hound",
+      "label": "Chó Swiss Hound",
+      "aliases": [
+        "Schweizer Laufhund - Chien Courant Suisse"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-348",
+      "species": "dog",
+      "name": "Taiwan Dog",
+      "label": "Chó Taiwan Dog",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-377",
+      "species": "dog",
+      "name": "Tatra Hound",
+      "label": "Chó Tatra Hound",
+      "aliases": [
+        "Tatranský Durič"
+      ],
+      "registries": [
+        "FCI provisional"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "akc-teddyrooseveltterrier",
+      "species": "dog",
+      "name": "Teddy Roosevelt Terrier",
+      "label": "Chó Teddy Roosevelt Terrier",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-358",
+      "species": "dog",
+      "name": "Thai Bangkaew Dog",
+      "label": "Chó Thai Bangkaew Dog",
+      "aliases": [
+        "Thai Banghaew"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-338",
+      "species": "dog",
+      "name": "Thai Ridgeback Dog",
+      "label": "Chó Thai Ridgeback Dog",
+      "aliases": [
+        "Thai Ridgeback"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-230",
+      "species": "dog",
+      "name": "Tibetan Mastiff",
+      "label": "Chó Tibetan Mastiff",
+      "aliases": [
+        "Do-Khyi"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-231",
+      "species": "dog",
+      "name": "Tibetan Spaniel",
+      "label": "Chó Tibetan Spaniel",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-209",
+      "species": "dog",
+      "name": "Tibetan Terrier",
+      "label": "Chó Tibetan Terrier",
+      "aliases": [
+        "Tibetan Terrier Tsang Apso"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-260",
+      "species": "dog",
+      "name": "Tosa",
+      "label": "Chó Tosa",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "akc-toyfoxterrier",
+      "species": "dog",
+      "name": "Toy Fox Terrier",
+      "label": "Chó Toy Fox Terrier",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-368",
+      "species": "dog",
+      "name": "Transmontano Mastiff",
+      "label": "Chó Transmontano Mastiff",
+      "aliases": [
+        "Cão De Gado Transmontano"
+      ],
+      "registries": [
+        "FCI provisional"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-241",
+      "species": "dog",
+      "name": "Transylvanian Hound",
+      "label": "Chó Transylvanian Hound",
+      "aliases": [
+        "Erdélyi Kopó",
+        "Hungarian Hound - Transylvanian Scent Hound"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "akc-treeingtennesseebrindle",
+      "species": "dog",
+      "name": "Treeing Tennessee Brindle",
+      "label": "Chó Treeing Tennessee Brindle",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "akc-treeingwalkercoonhound",
+      "species": "dog",
+      "name": "Treeing Walker Coonhound",
+      "label": "Chó Treeing Walker Coonhound",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-68",
+      "species": "dog",
+      "name": "Tyrolean Hound",
+      "label": "Chó Tyrolean Hound",
+      "aliases": [
+        "Tiroler Bracke"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-370",
+      "species": "dog",
+      "name": "Valencian Terrier",
+      "label": "Chó Valencian Terrier",
+      "aliases": [
+        "Gos Rater Valencià"
+      ],
+      "registries": [
+        "FCI provisional"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-57",
+      "species": "dog",
+      "name": "Vizsla",
+      "label": "Chó Vizsla",
+      "aliases": [
+        "Hungarian Short-Haired Pointer",
+        "Hungarian Short-Haired Pointer (Vizsla)",
+        "Rövidszörü Magyar Vizsla"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-195",
+      "species": "dog",
+      "name": "Volpino Italiano",
+      "label": "Chó Volpino Italiano",
+      "aliases": [
+        "Italian Volpino"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "fci-99",
+      "species": "dog",
+      "name": "Weimaraner",
+      "label": "Chó Weimaraner",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-38",
+      "species": "dog",
+      "name": "Welsh Corgi Cardigan",
+      "label": "Chó Corgi Cardigan",
+      "aliases": [
+        "Cardigan Welsh Corgi",
+        "Welsh Corgi (Cardigan)"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-39",
+      "species": "dog",
+      "name": "Welsh Corgi Pembroke",
+      "label": "Chó Corgi Pembroke",
+      "aliases": [
+        "Pembroke Welsh Corgi",
+        "Welsh Corgi (Pembroke)"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-126",
+      "species": "dog",
+      "name": "Welsh Springer Spaniel",
+      "label": "Chó Welsh Springer Spaniel",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-78",
+      "species": "dog",
+      "name": "Welsh Terrier",
+      "label": "Chó Welsh Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 1
+    },
+    {
+      "id": "fci-85",
+      "species": "dog",
+      "name": "West Highland White Terrier",
+      "label": "Chó West Highland White Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-100",
+      "species": "dog",
+      "name": "Westphalian Dachsbracke",
+      "label": "Chó Westphalian Dachsbracke",
+      "aliases": [
+        "Westfälische Dachsbracke"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-306",
+      "species": "dog",
+      "name": "West Siberian Laika",
+      "label": "Chó West Siberian Laika",
+      "aliases": [
+        "Zapadno-Sibirskaïa Laïka"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-221",
+      "species": "dog",
+      "name": "Wetterhoun",
+      "label": "Chó Wetterhoun",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-162",
+      "species": "dog",
+      "name": "Whippet",
+      "label": "Chó Whippet",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-347",
+      "species": "dog",
+      "name": "White Swiss Shepherd Dog",
+      "label": "Chó White Swiss Shepherd Dog",
+      "aliases": [
+        "Berger Blanc Suisse"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-169",
+      "species": "dog",
+      "name": "Wire Fox Terrier",
+      "label": "Chó Wire Fox Terrier",
+      "aliases": [
+        "Fox Terrier (Wire)"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-107",
+      "species": "dog",
+      "name": "Wirehaired Pointing Griffon",
+      "label": "Chó Wirehaired Pointing Griffon",
+      "aliases": [
+        "French Wire-Haired Korthals Pointing Griffon",
+        "Griffon A Poil Dur Korthals",
+        "Griffon Korthals",
+        "Wire-Haired Pointing Griffon Korthals"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-239",
+      "species": "dog",
+      "name": "Wirehaired Vizsla",
+      "label": "Chó Wirehaired Vizsla",
+      "aliases": [
+        "Drótzörü Magyar Vizsla",
+        "Hungarian Wire-Haired Pointer",
+        "Hungarian Wire-Haired Pointer (Vizsla)"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "akc-workingkelpie",
+      "species": "dog",
+      "name": "Working Kelpie",
+      "label": "Chó Working Kelpie",
+      "aliases": [],
+      "registries": [
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-234",
+      "species": "dog",
+      "name": "Xoloitzcuintli",
+      "label": "Chó Xoloitzcuintli",
+      "aliases": [
+        "Mexican Hairless Dog",
+        "Xoloitzcuintle"
+      ],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 17
+    },
+    {
+      "id": "fci-365",
+      "species": "dog",
+      "name": "Yakutian Laika",
+      "label": "Chó Yakutian Laika",
+      "aliases": [
+        "Yakutskaya Laika"
+      ],
+      "registries": [
+        "FCI provisional",
+        "AKC"
+      ],
+      "reference_photos": 0
+    },
+    {
+      "id": "fci-86",
+      "species": "dog",
+      "name": "Yorkshire Terrier",
+      "label": "Chó Yorkshire Terrier",
+      "aliases": [],
+      "registries": [
+        "FCI",
+        "AKC"
+      ],
+      "reference_photos": 34
+    },
+    {
+      "id": "fci-41",
+      "species": "dog",
+      "name": "Yugoslavian Shepherd Dog - Sharplanina",
+      "label": "Chó Yugoslavian Shepherd Dog - Sharplanina",
+      "aliases": [
+        "Jugoslovenski Ovcarski Pas-Sarplaninac"
+      ],
+      "registries": [
+        "FCI"
+      ],
+      "reference_photos": 0
+    }
+  ],
+  "model": {
+    "encoder": "Xenova/clip-vit-base-patch32@d15189d",
+    "image_size": 224,
+    "dimension": 512,
+    "coarse_rows": 6,
+    "reference_weight": 0.85,
+    "reference_floor": 0.04,
+    "sparse_weight": 0.16,
+    "sparse_floor": 0.67,
+    "ridge_regularization": 0.6,
+    "confident_margin": 0.12,
+    "pet_margin": -0.006476507056504488,
+    "encoder_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299"
+  }
+}

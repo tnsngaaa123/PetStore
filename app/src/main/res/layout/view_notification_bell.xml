@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="48dp"
+    android:layout_height="48dp"
+    android:clipChildren="false">
+    <ImageButton
+        android:id="@+id/btnNotificationBell"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_pet_bell_button"
+        android:contentDescription="Thông báo"
+        android:foreground="?attr/selectableItemBackgroundBorderless"
+        android:padding="11dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_pet_bell"/>
+    <TextView
+        android:id="@+id/tvNotificationCount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:background="@drawable/bg_pet_notification_count"
+        android:gravity="center"
+        android:importantForAccessibility="no"
+        android:minWidth="18dp"
+        android:minHeight="18dp"
+        android:paddingHorizontal="3dp"
+        android:textColor="@color/pet_on_error"
+        android:visibility="gone"
+        android:textAppearance="@style/PetNotificationCount"/>
+</FrameLayout>

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <color name="pet_brand">#FF8A1F</color>
+    <color name="pet_on_brand">#291400</color>
+    <color name="pet_danger">#E82020</color>
+    <color name="pet_on_danger">#FFFFFF</color>
+</resources>

@@ -1,0 +1,438 @@
+[
+  {
+    "id": "AB",
+    "name": "Abyssinian"
+  },
+  {
+    "id": "ABT",
+    "name": "American Bobtail"
+  },
+  {
+    "id": "ABS",
+    "name": "American Bobtail Shorthair"
+  },
+  {
+    "id": "AC",
+    "name": "American Curl"
+  },
+  {
+    "id": "ACL",
+    "name": "American Curl Longhair"
+  },
+  {
+    "id": "AS",
+    "name": "American Shorthair"
+  },
+  {
+    "id": "AW",
+    "name": "American Wirehair"
+  },
+  {
+    "id": "AUM",
+    "name": "Australian Mist"
+  },
+  {
+    "id": "BA",
+    "name": "Balinese"
+  },
+  {
+    "id": "BG",
+    "name": "Bengal"
+  },
+  {
+    "id": "BGL",
+    "name": "Bengal Longhair"
+  },
+  {
+    "id": "BI",
+    "name": "Birman"
+  },
+  {
+    "id": "BO",
+    "name": "Bombay"
+  },
+  {
+    "id": "BL",
+    "name": "British Longhair"
+  },
+  {
+    "id": "BS",
+    "name": "British Shorthair"
+  },
+  {
+    "id": "BU",
+    "name": "Burmese"
+  },
+  {
+    "id": "BM",
+    "name": "Burmilla"
+  },
+  {
+    "id": "BML",
+    "name": "Burmilla Longhair"
+  },
+  {
+    "id": "CX",
+    "name": "Chartreux"
+  },
+  {
+    "id": "CU",
+    "name": "Chausie"
+  },
+  {
+    "id": "CB",
+    "name": "Cherubim"
+  },
+  {
+    "id": "CR",
+    "name": "Cornish Rex"
+  },
+  {
+    "id": "CY",
+    "name": "Cymric"
+  },
+  {
+    "id": "DR",
+    "name": "Devon Rex"
+  },
+  {
+    "id": "DSK",
+    "name": "Donskoy"
+  },
+  {
+    "id": "EM",
+    "name": "Egyptian Mau"
+  },
+  {
+    "id": "ES",
+    "name": "Exotic Shorthair"
+  },
+  {
+    "id": "HB",
+    "name": "Havana"
+  },
+  {
+    "id": "HG",
+    "name": "Highlander"
+  },
+  {
+    "id": "HGS",
+    "name": "Highlander Shorthair"
+  },
+  {
+    "id": "HI",
+    "name": "Himalayan"
+  },
+  {
+    "id": "JB",
+    "name": "Japanese Bobtail"
+  },
+  {
+    "id": "JBL",
+    "name": "Japanese Bobtail Longhair"
+  },
+  {
+    "id": "KM",
+    "name": "Khaomanee"
+  },
+  {
+    "id": "KT",
+    "name": "Korat"
+  },
+  {
+    "id": "KB",
+    "name": "Kurilian Bobtail"
+  },
+  {
+    "id": "KBL",
+    "name": "Kurilian Bobtail Longhair"
+  },
+  {
+    "id": "LP",
+    "name": "LaPerm"
+  },
+  {
+    "id": "LPS",
+    "name": "LaPerm Shorthair"
+  },
+  {
+    "id": "LY",
+    "name": "Lykoi"
+  },
+  {
+    "id": "MC",
+    "name": "Maine Coon"
+  },
+  {
+    "id": "MCP",
+    "name": "Maine Coon Polydactyl"
+  },
+  {
+    "id": "MX",
+    "name": "Manx"
+  },
+  {
+    "id": "MNT",
+    "name": "Minuet"
+  },
+  {
+    "id": "MNL",
+    "name": "Minuet Longhair"
+  },
+  {
+    "id": "MK",
+    "name": "Munchkin"
+  },
+  {
+    "id": "MKL",
+    "name": "Munchkin Longhair"
+  },
+  {
+    "id": "NB",
+    "name": "Nebelung"
+  },
+  {
+    "id": "NF",
+    "name": "Norwegian Forest"
+  },
+  {
+    "id": "OC",
+    "name": "Ocicat"
+  },
+  {
+    "id": "OL",
+    "name": "Oriental Longhair"
+  },
+  {
+    "id": "OS",
+    "name": "Oriental Shorthair"
+  },
+  {
+    "id": "PS",
+    "name": "Persian"
+  },
+  {
+    "id": "PD",
+    "name": "Peterbald"
+  },
+  {
+    "id": "PB",
+    "name": "Pixiebob"
+  },
+  {
+    "id": "PBL",
+    "name": "Pixiebob Longhair"
+  },
+  {
+    "id": "RD",
+    "name": "Ragdoll"
+  },
+  {
+    "id": "RB",
+    "name": "Russian Blue"
+  },
+  {
+    "id": "SV",
+    "name": "Savannah"
+  },
+  {
+    "id": "SCS",
+    "name": "Scottish Straight"
+  },
+  {
+    "id": "SC",
+    "name": "Scottish Straight Longhair"
+  },
+  {
+    "id": "SF",
+    "name": "Scottish Fold"
+  },
+  {
+    "id": "SFL",
+    "name": "Scottish Fold Longhair"
+  },
+  {
+    "id": "SR",
+    "name": "Selkirk Rex"
+  },
+  {
+    "id": "SRL",
+    "name": "Selkirk Rex Longhair"
+  },
+  {
+    "id": "SI",
+    "name": "Siamese"
+  },
+  {
+    "id": "SB",
+    "name": "Siberian"
+  },
+  {
+    "id": "SG",
+    "name": "Singapura"
+  },
+  {
+    "id": "SN",
+    "name": "Snowshoe"
+  },
+  {
+    "id": "SO",
+    "name": "Somali"
+  },
+  {
+    "id": "SX",
+    "name": "Sphynx"
+  },
+  {
+    "id": "TR",
+    "name": "Tennessee Rex Longhair"
+  },
+  {
+    "id": "TRS",
+    "name": "Tennessee Rex Shorthair"
+  },
+  {
+    "id": "TH",
+    "name": "Thai"
+  },
+  {
+    "id": "TO",
+    "name": "Tonkinese"
+  },
+  {
+    "id": "TG",
+    "name": "Toyger"
+  },
+  {
+    "id": "TA",
+    "name": "Turkish Angora"
+  },
+  {
+    "id": "TV",
+    "name": "Turkish Van"
+  },
+  {
+    "id": "SE",
+    "name": "Serengeti"
+  },
+  {
+    "id": "TB",
+    "name": "Toybob"
+  },
+  {
+    "id": "TBL",
+    "name": "Toybob Longhair"
+  },
+  {
+    "id": "APL",
+    "name": "Aphrodite Longhair"
+  },
+  {
+    "id": "APS",
+    "name": "Aphrodite Shorthair"
+  },
+  {
+    "id": "ANL",
+    "name": "Asian Longhair"
+  },
+  {
+    "id": "ANS",
+    "name": "Asian Shorthair"
+  },
+  {
+    "id": "BR",
+    "name": "Bristol"
+  },
+  {
+    "id": "SP",
+    "name": "California Spangled"
+  },
+  {
+    "id": "CE",
+    "name": "Ceylon"
+  },
+  {
+    "id": "CHY",
+    "name": "Chantilly"
+  },
+  {
+    "id": "CH",
+    "name": "Chinese Harlequin"
+  },
+  {
+    "id": "CO",
+    "name": "Copper"
+  },
+  {
+    "id": "UBU",
+    "name": "European Burmese"
+  },
+  {
+    "id": "USH",
+    "name": "European Shorthair"
+  },
+  {
+    "id": "GER",
+    "name": "German Rex"
+  },
+  {
+    "id": "MD",
+    "name": "Mandalay"
+  },
+  {
+    "id": "MSL",
+    "name": "Minskin"
+  },
+  {
+    "id": "OA",
+    "name": "Ojos Azules"
+  },
+  {
+    "id": "OAL",
+    "name": "Ojos Azules Longhair"
+  },
+  {
+    "id": "RG",
+    "name": "RagaMuffin"
+  },
+  {
+    "id": "RF",
+    "name": "Ruffle"
+  },
+  {
+    "id": "SA",
+    "name": "Safari"
+  },
+  {
+    "id": "SK",
+    "name": "Sokoke"
+  },
+  {
+    "id": "TF",
+    "name": "Tiffany"
+  },
+  {
+    "id": "VW",
+    "name": "Vienna Woods"
+  },
+  {
+    "id": "YC",
+    "name": "York Chocolate"
+  },
+  {
+    "id": "cymric-tailed",
+    "name": "Cymric Tailed"
+  },
+  {
+    "id": "manx-tailed",
+    "name": "Manx Tailed"
+  },
+  {
+    "id": "minuet-talls",
+    "name": "Minuet Talls"
+  },
+  {
+    "id": "minuet-talls-longhair",
+    "name": "Minuet Talls Longhair"
+  }
+]

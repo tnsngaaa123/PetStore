@@ -1,0 +1,4 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/pet_accent_container" />
+    <corners android:radius="@dimen/pet_radius_pill" />
+</shape>

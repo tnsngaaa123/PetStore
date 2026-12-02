@@ -1,0 +1,182 @@
+[
+  {
+    "id": "petstore-dog-kibble",
+    "name": "Hạt gà cho chó 1 kg",
+    "category": "Thức ăn",
+    "description": "Hạt khô vị gà cho chó trưởng thành, đóng túi 1 kg. Chia khẩu phần theo cân nặng và luôn để sẵn nước sạch.",
+    "price": 129000,
+    "stock": 32,
+    "photo": "dog_kibble.jpg"
+  },
+  {
+    "id": "petstore-tuna-pate",
+    "name": "Pate cá ngừ cho mèo 85 g",
+    "category": "Thức ăn",
+    "description": "Pate mềm vị cá ngừ, hộp 85 g. Dùng trực tiếp hoặc trộn cùng hạt. Bảo quản lạnh phần còn lại sau khi mở.",
+    "price": 29000,
+    "stock": 60,
+    "photo": "tuna_pate.jpg"
+  },
+  {
+    "id": "petstore-goat-milk",
+    "name": "Sữa dê cho thú cưng 200 ml",
+    "category": "Thức uống",
+    "description": "Sữa dê dạng uống dành cho chó và mèo. Cho thử lượng nhỏ trước và dùng theo hướng dẫn trên bao bì.",
+    "price": 45000,
+    "stock": 36,
+    "photo": "goat_milk.jpg"
+  },
+  {
+    "id": "petstore-travel-bottle",
+    "name": "Bình nước dạo chơi 350 ml",
+    "category": "Khác",
+    "description": "Bình 350 ml màu xanh ngọc có máng uống liền thân và khóa chống rò. Tiện mang theo khi dạo phố hoặc đi xa.",
+    "price": 109000,
+    "stock": 24,
+    "photo": "travel_bottle.jpg"
+  },
+  {
+    "id": "petstore-cat-collar",
+    "name": "Vòng cổ mèo chuông cam",
+    "category": "Vòng cổ",
+    "description": "Vòng vải màu cam san hô có chuông nhỏ và khóa nhả an toàn. Điều chỉnh vừa cổ, chừa khoảng hai ngón tay.",
+    "price": 49000,
+    "stock": 30,
+    "photo": "cat_collar.jpg"
+  },
+  {
+    "id": "petstore-reflective-collar",
+    "name": "Vòng cổ chó phản quang",
+    "category": "Vòng cổ",
+    "description": "Vòng cổ xanh navy có đường phản quang, khóa gài và khoen kim loại để móc dây dắt. Phù hợp đi dạo buổi tối.",
+    "price": 79000,
+    "stock": 28,
+    "photo": "reflective_collar.jpg"
+  },
+  {
+    "id": "petstore-sage-leash",
+    "name": "Dây dắt xanh sage 1,5 m",
+    "category": "Dây dẫn",
+    "description": "Dây dệt màu xanh sage dài 1,5 m, tay cầm mềm và móc xoay để giảm xoắn khi đi dạo.",
+    "price": 99000,
+    "stock": 26,
+    "photo": "sage_leash.jpg"
+  },
+  {
+    "id": "petstore-bubble-backpack",
+    "name": "Balo phi hành gia màu kem",
+    "category": "Balo",
+    "description": "Balo vận chuyển thú cưng cỡ nhỏ, có cửa sổ trong và lỗ thoáng hai bên. Dùng khi đi quãng ngắn, tránh để thú cưng dưới nắng nóng.",
+    "price": 459000,
+    "stock": 12,
+    "photo": "bubble_backpack.jpg"
+  },
+  {
+    "id": "petstore-feeding-bowl",
+    "name": "Bát ăn đế chống trượt",
+    "category": "Khác",
+    "description": "Bát màu ngà dễ vệ sinh, đáy bám mặt sàn. Dùng cho hạt, thức ăn ướt hoặc nước uống.",
+    "price": 69000,
+    "stock": 35,
+    "photo": "feeding_bowl.jpg"
+  },
+  {
+    "id": "petstore-slicker-brush",
+    "name": "Lược gỡ rối lông màu đào",
+    "category": "Khác",
+    "description": "Lược chải lông cán màu đào, phù hợp gỡ rối nhẹ và lấy lông rụng. Chải xuôi theo chiều lông.",
+    "price": 89000,
+    "stock": 24,
+    "photo": "slicker_brush.jpg"
+  },
+  {
+    "id": "petstore-kitten-kibble",
+    "name": "Hạt cho mèo con 500 g",
+    "category": "Thức ăn",
+    "description": "Hạt cỡ nhỏ dành cho mèo con, túi 500 g. Chia khẩu phần theo hướng dẫn trên bao bì.",
+    "price": 89000,
+    "stock": 38,
+    "photo": "kitten-kibble.jpg"
+  },
+  {
+    "id": "petstore-chicken-dog-pate",
+    "name": "Pate gà cho chó 100 g",
+    "category": "Thức ăn",
+    "description": "Pate gà mềm cho chó, hộp 100 g. Có thể trộn với hạt. Bảo quản lạnh phần còn lại sau khi mở.",
+    "price": 32000,
+    "stock": 42,
+    "photo": "chicken-dog-pate.jpg"
+  },
+  {
+    "id": "petstore-puppy-milk",
+    "name": "Sữa bột chó con 200 g",
+    "category": "Thức uống",
+    "description": "Sữa bột đóng hộp 200 g kèm muỗng đong. Pha theo tỷ lệ trên bao bì trước khi sử dụng.",
+    "price": 139000,
+    "stock": 22,
+    "photo": "puppy-milk.jpg"
+  },
+  {
+    "id": "petstore-moon-cat-collar",
+    "name": "Vòng cổ mèo mặt trăng",
+    "category": "Vòng cổ",
+    "description": "Vòng cổ vải tím nhạt có mặt trăng nhỏ và khóa nhả nhanh. Dễ điều chỉnh theo vòng cổ.",
+    "price": 59000,
+    "stock": 27,
+    "photo": "moon-cat-collar.jpg"
+  },
+  {
+    "id": "petstore-orange-reflective-leash",
+    "name": "Dây dắt cam phản quang",
+    "category": "Dây dẫn",
+    "description": "Dây dắt màu cam có sợi phản quang và móc xoay kim loại. Chiều dài 1,5 m.",
+    "price": 119000,
+    "stock": 24,
+    "photo": "orange-reflective-leash.jpg"
+  },
+  {
+    "id": "petstore-retractable-leash",
+    "name": "Dây dắt tự thu 3 m",
+    "category": "Dây dẫn",
+    "description": "Dây dắt tự thu màu xanh ngọc, có tay cầm và nút khóa chiều dài. Dùng khi đi dạo.",
+    "price": 159000,
+    "stock": 20,
+    "photo": "retractable-leash.jpg"
+  },
+  {
+    "id": "petstore-pink-mesh-backpack",
+    "name": "Balo lưới hồng cho thú cưng",
+    "category": "Balo",
+    "description": "Balo vải màu hồng có mặt lưới thông gió và quai đeo điều chỉnh. Phù hợp thú cưng nhỏ.",
+    "price": 389000,
+    "stock": 14,
+    "photo": "pink-mesh-backpack.jpg"
+  },
+  {
+    "id": "petstore-slate-travel-backpack",
+    "name": "Balo vận chuyển xám than",
+    "category": "Balo",
+    "description": "Balo màu xám than có mặt lưới, khe thoáng và đệm lưng. Dùng để di chuyển quãng ngắn.",
+    "price": 429000,
+    "stock": 12,
+    "photo": "slate-travel-backpack.jpg"
+  },
+  {
+    "id": "petstore-yellow-chew-ball",
+    "name": "Bóng cao su vàng cho chó",
+    "category": "Khác",
+    "description": "Bóng cao su có gân nổi để chơi ném và nhặt. Chọn kích thước vừa với thú cưng.",
+    "price": 69000,
+    "stock": 36,
+    "photo": "yellow-chew-ball.jpg"
+  },
+  {
+    "id": "petstore-mint-water-fountain",
+    "name": "Đài nước gốm xanh bạc hà",
+    "category": "Khác",
+    "description": "Đài nước gốm tuần hoàn cho mèo với bát rộng. Vệ sinh bát và thay nước định kỳ.",
+    "price": 379000,
+    "stock": 11,
+    "photo": "mint-water-fountain.jpg"
+  }
+]

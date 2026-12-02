@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <color name="pet_background">#121822</color>
+  <color name="pet_surface">#1C2635</color>
+  <color name="pet_surface_warm">#253246</color>
+  <color name="pet_text">#F7F7FD</color>
+  <color name="pet_text_secondary">#CDD6E7</color>
+  <color name="pet_primary">@color/pet_brand</color>
+  <color name="pet_on_primary">@color/pet_on_brand</color>
+  <color name="pet_action">@color/pet_brand</color>
+  <color name="pet_on_action">@color/pet_on_brand</color>
+  <color name="pet_action_pressed">@color/pet_brand</color>
+  <color name="pet_disabled">#374256</color>
+  <color name="pet_on_disabled">#D8E0EF</color>
+  <color name="pet_container">#613816</color>
+  <color name="pet_on_container">#FFE9D5</color>
+  <color name="pet_outline">#354359</color>
+  <color name="pet_outline_strong">#8797B1</color>
+  <color name="pet_error">#FF6464</color>
+  <color name="pet_on_error">#690005</color>
+  <color name="pet_error_container">#57221D</color>
+  <color name="pet_on_error_container">#FFDAD5</color>
+  <color name="pet_accent">@color/pet_brand</color>
+  <color name="pet_accent_container">#4B3022</color>
+  <color name="pet_success">#9BEACE</color>
+  <color name="pet_success_container">#193D37</color>
+  <color name="pet_info">#B9D3FF</color>
+  <color name="pet_info_container">#253A5A</color>
+  <color name="pet_on_secondary">#0D3026</color>
+  <color name="pet_header_start">#25344B</color>
+  <color name="pet_header_end">#1C2635</color>
+  <color name="pet_violet">#E0CAFF</color>
+  <color name="pet_on_violet">#30204B</color>
+  <color name="pet_violet_container">#3C2D55</color>
+  <bool name="pet_light_system_bars">false</bool>
+</resources>

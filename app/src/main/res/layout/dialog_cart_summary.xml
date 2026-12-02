@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical">
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Giỏ hàng"
+            android:textAppearance="@style/PetScreenTitle"/>
+        <ImageButton
+            android:id="@+id/btnCloseQuickCart"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_pet_close"
+            android:padding="12dp"
+            android:contentDescription="Đóng giỏ hàng"/>
+    </LinearLayout>
+    <TextView
+        android:id="@+id/tvQuickCartStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="12dp"
+        android:text="Đang tải giỏ hàng…"
+        android:textAppearance="@style/PetBody"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvQuickCart"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingVertical="8dp"/>
+    <TextView
+        android:id="@+id/tvQuickCartTotal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="12dp"
+        android:textAppearance="@style/PetItemTitle"/>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnQuickCartCheckout"
+        style="@style/Widget.PetStore.Action"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chuyển tới thanh toán"
+        android:enabled="false"/>
+</LinearLayout>

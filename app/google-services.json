@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "533068330344",
+    "project_id": "petstore-d8cc7",
+    "storage_bucket": "petstore-d8cc7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:533068330344:android:ac10e0ca9f6b79bd42d2dd",
+        "android_client_info": {
+          "package_name": "com.example.petstore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBujtLXp6WhxJRotKuPintPGaNZ2YeGDCM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

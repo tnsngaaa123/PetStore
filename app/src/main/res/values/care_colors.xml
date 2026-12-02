@@ -1,0 +1,4 @@
+<resources>
+    <color name="care_accent">@color/pet_primary</color>
+    <color name="care_on_accent">@color/pet_on_primary</color>
+</resources>

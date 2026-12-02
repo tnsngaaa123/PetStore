@@ -1,0 +1,8 @@
+<resources>
+    <dimen name="pet_radius_card">20dp</dimen>
+    <dimen name="pet_radius_field">14dp</dimen>
+    <dimen name="pet_radius_button">16dp</dimen>
+    <dimen name="pet_radius_photo">14dp</dimen>
+    <dimen name="pet_radius_dialog">24dp</dimen>
+    <dimen name="pet_radius_pill">50dp</dimen>
+</resources>

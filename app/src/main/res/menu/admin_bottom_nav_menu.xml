@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_admin_add_product"
+        android:icon="@drawable/ic_pet_store"
+        android:title="Sản phẩm"/>
+    <item
+        android:id="@+id/nav_admin_pet_care"
+        android:icon="@drawable/ic_pet_care"
+        android:title="Chăm sóc"/>
+    <item
+        android:id="@+id/nav_admin_orders"
+        android:icon="@drawable/ic_pet_order"
+        android:title="Đơn hàng"/>
+    <item
+        android:id="@+id/nav_admin_vouchers"
+        android:icon="@drawable/ic_pet_ticket"
+        android:title="Voucher"/>
+    <item
+        android:id="@+id/nav_admin_account"
+        android:icon="@drawable/ic_pet_profile"
+        android:title="Tài khoản"/>
+</menu>

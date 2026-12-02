@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="20dp"
+    android:paddingVertical="12dp">
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.PetStore.Field"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tìm nhanh hoặc nhập địa chỉ">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/edtChoiceSearch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textCapWords"
+            android:minHeight="56dp"
+            android:singleLine="true"
+            android:textAppearance="@style/PetInput"/>
+    </com.google.android.material.textfield.TextInputLayout>
+    <ListView
+        android:id="@+id/listProfileChoices"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:divider="@color/pet_outline"
+        android:dividerHeight="1dp"/>
+</LinearLayout>

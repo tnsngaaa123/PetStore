@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.PetStore.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="14dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical">
+            <ImageView
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:background="@drawable/bg_pet_brand_mark"
+                android:importantForAccessibility="no"
+                android:padding="10dp"
+                android:src="@drawable/ic_pet_ticket"/>
+            <TextView
+                android:id="@+id/tvAdminVoucherCode"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:textColor="@color/pet_text"
+                tools:text="PETSTORE15"
+                android:textAppearance="@style/PetItemTitle"/>
+            <TextView
+                android:id="@+id/tvAdminVoucherStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_pet_badge"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp"
+                android:textColor="@color/pet_accent"
+                tools:text="Đang bật"
+                android:textAppearance="@style/PetBadge"/>
+        </LinearLayout>
+        <TextView
+            android:id="@+id/tvAdminVoucherValue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:textColor="@color/pet_primary"
+            tools:text="Giảm 15.000 đ"
+            android:textAppearance="@style/PetTotal"/>
+        <TextView
+            android:id="@+id/tvAdminVoucherUsage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:textAppearance="@style/PetBody"
+            tools:text="Đơn từ 100.000 đ · Đã dùng 3/50 lượt"/>
+        <TextView
+            android:id="@+id/tvAdminVoucherDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:textAppearance="@style/PetBody"
+            tools:text="Ưu đãi cho lần mua đầu tiên."/>
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnEditAdminVoucher"
+            style="@style/Widget.PetStore.Secondary"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_marginTop="6dp"
+            android:text="Chỉnh sửa"
+            app:icon="@drawable/ic_pet_edit"/>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,11 @@
+<resources>
+    <style name="PetScreenTitle" parent="Base.PetScreenTitle">
+        <item name="android:textFontWeight">700</item>
+    </style>
+    <style name="PetPageTitle" parent="Base.PetPageTitle">
+        <item name="android:textFontWeight">700</item>
+    </style>
+    <style name="PetSectionTitle" parent="Base.PetSectionTitle">
+        <item name="android:textFontWeight">700</item>
+    </style>
+</resources>

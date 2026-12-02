@@ -1,0 +1,523 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function owns(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    function userPath(uid) {
+      return /databases/$(database)/documents/Users/$(uid);
+    }
+
+    function isAdmin() {
+      return signedIn() && get(userPath(request.auth.uid)).data.get('role', '') == 'admin';
+    }
+
+    function bounded(value, maxSize) {
+      return value is string && value.size() <= maxSize;
+    }
+
+    function between(value, min, max) {
+      return value is int && value >= min && value <= max;
+    }
+
+    function image(value) {
+      return bounded(value, 120000) && (value == '' || value.matches('^data:image/jpeg;base64,[A-Za-z0-9+/=]+$'));
+    }
+
+    function changed() {
+      return request.resource.data.diff(resource.data).affectedKeys();
+    }
+
+    function optionalText(data, key, size) {
+      return bounded(data.get(key, ''), size);
+    }
+
+    function validProfile(data) {
+      return optionalText(data, 'name', 100)
+          && optionalText(data, 'phone', 20)
+          && optionalText(data, 'age', 3)
+          && optionalText(data, 'gender', 25)
+          && optionalText(data, 'email', 254)
+          && optionalText(data, 'address', 512)
+          && optionalText(data, 'province', 100)
+          && optionalText(data, 'district', 100)
+          && optionalText(data, 'ward', 100)
+          && optionalText(data, 'street_address', 200)
+          && data.get('shipFee', 26000) in [26000, 30000, 36000, 40000]
+          && data.get('notifications_enabled', true) is bool;
+    }
+
+    function shippingTier(province) {
+      return province.matches('^(Tỉnh |Thành phố |TP[.] ?)?(Hồ Chí Minh|Bình Dương|Đồng Nai|Tây Ninh|Bình Phước|Bà Rịa - Vũng Tàu)$') ? 26000
+          : province.matches('^(Tỉnh |Thành phố |TP[.] ?)?(Cần Thơ|Long An|Tiền Giang|Bến Tre|Trà Vinh|Vĩnh Long|Đồng Tháp|An Giang|Kiên Giang|Hậu Giang|Sóc Trăng|Bạc Liêu|Cà Mau)$') ? 30000
+          : province.matches('^(Tỉnh |Thành phố |TP[.] ?)?(Hà Nội|Hải Phòng|Quảng Ninh|Bắc Ninh|Hà Nam|Hải Dương|Hưng Yên|Nam Định|Ninh Bình|Thái Bình|Vĩnh Phúc|Bắc Giang|Bắc Kạn|Cao Bằng|Hà Giang|Lạng Sơn|Phú Thọ|Thái Nguyên|Tuyên Quang|Yên Bái|Điện Biên|Hòa Bình|Lai Châu|Sơn La|Lào Cai)$') ? 40000
+          : 36000;
+    }
+
+    function validShipping(data) {
+      return data.province.size() > 0 && data.district.size() > 0 && data.ward.size() > 0
+          && data.street_address.size() > 0
+          && data.address == data.street_address + ', ' + data.ward + ', ' + data.district + ', ' + data.province
+          && data.shipFee == shippingTier(data.province);
+    }
+
+    match /Users/{uid} {
+      allow get: if owns(uid) || isAdmin();
+      allow create: if owns(uid)
+          && request.resource.data.keys().hasOnly(['role', 'name', 'email', 'age', 'gender', 'phone', 'address'])
+          && request.resource.data.role == 'user'
+          && request.resource.data.email == request.auth.token.email
+          && validProfile(request.resource.data);
+      allow update: if owns(uid)
+          && changed().hasOnly(['name', 'phone', 'age', 'gender', 'email', 'address', 'province',
+              'district', 'ward', 'street_address', 'shipFee', 'avatarBase64', 'notifications_enabled', 'updatedAt'])
+          && validProfile(request.resource.data)
+          && (!changed().hasAny(['avatarBase64']) || image(request.resource.data.avatarBase64))
+          && (!changed().hasAny(['address', 'province', 'district', 'ward', 'street_address', 'shipFee'])
+              || validShipping(request.resource.data))
+          && (!changed().hasAny(['email']) || request.resource.data.email == request.auth.token.email);
+
+      match /Cart/{productId} {
+        allow read, delete: if owns(uid);
+        allow create, update: if owns(uid)
+            && request.resource.data.keys().hasOnly(['quantity'])
+            && between(request.resource.data.quantity, 1, 9999);
+      }
+
+      match /PushDevices/{deviceId} {
+        allow read, delete: if owns(uid);
+        allow create, update: if owns(uid) && exists(userPath(uid))
+            && deviceId.matches('^[a-f0-9-]{36}$')
+            && request.resource.data.keys().hasAll(['token', 'enabled', 'updatedAt'])
+            && request.resource.data.keys().hasOnly(['token', 'enabled', 'updatedAt'])
+            && bounded(request.resource.data.token, 4096) && request.resource.data.token.size() >= 20
+            && request.resource.data.enabled is bool
+            && request.resource.data.updatedAt == request.time;
+      }
+
+      match /OwnedVouchers/{code} {
+        allow read, delete: if owns(uid);
+        allow create, update: if owns(uid)
+            && request.resource.data.keys().hasOnly(['code'])
+            && request.resource.data.code == code
+            && get(voucherPath(code)).data.active == true;
+      }
+
+      match /Notifications/{eventId} {
+        allow read: if owns(uid);
+        allow create: if isAdmin() && validNotification(request.resource.data)
+            && validUserNotification(uid, eventId, request.resource.data);
+        allow update: if owns(uid) && changed().hasOnly(['read'])
+            && request.resource.data.read == true;
+      }
+    }
+
+    function productPath(productId) {
+      return /databases/$(database)/documents/Products/$(productId);
+    }
+
+    function orderPath(orderId) {
+      return /databases/$(database)/documents/Orders/$(orderId);
+    }
+
+    function voucherPath(code) {
+      return /databases/$(database)/documents/Vouchers/$(code);
+    }
+
+    function petPath(recordId) {
+      return /databases/$(database)/documents/pet_records/$(recordId);
+    }
+
+    function validProduct(data) {
+      return data.keys().hasOnly(['name', 'description', 'price', 'stock', 'category', 'imageUrl', 'active', 'lastOrderId'])
+          && bounded(data.name, 100) && data.name.size() > 0
+          && optionalText(data, 'description', 1200)
+          && between(data.price, 1, 100000000)
+          && between(data.stock, 0, 1000000)
+          && data.category in ['Thức ăn', 'Thức uống', 'Vòng cổ', 'Dây dẫn', 'Balo', 'Khác']
+          && data.get('active', true) is bool
+          && optionalText(data, 'lastOrderId', 128);
+    }
+
+    // BEGIN STARTER CATALOG
+    function starterData(name, description, category, price, stock, photo) {
+      return {'name': name, 'description': description, 'category': category,
+          'price': price, 'stock': stock, 'active': true,
+          'imageUrl': 'file:///android_asset/starter_catalog/' + photo};
+    }
+
+    function starterProduct(productId) {
+      return {
+        "petstore-dog-kibble": starterData("Hạt gà cho chó 1 kg", "Hạt khô vị gà cho chó trưởng thành, đóng túi 1 kg. Chia khẩu phần theo cân nặng và luôn để sẵn nước sạch.", "Thức ăn", 129000, 32, "dog_kibble.jpg"),
+        "petstore-tuna-pate": starterData("Pate cá ngừ cho mèo 85 g", "Pate mềm vị cá ngừ, hộp 85 g. Dùng trực tiếp hoặc trộn cùng hạt. Bảo quản lạnh phần còn lại sau khi mở.", "Thức ăn", 29000, 60, "tuna_pate.jpg"),
+        "petstore-goat-milk": starterData("Sữa dê cho thú cưng 200 ml", "Sữa dê dạng uống dành cho chó và mèo. Cho thử lượng nhỏ trước và dùng theo hướng dẫn trên bao bì.", "Thức uống", 45000, 36, "goat_milk.jpg"),
+        "petstore-travel-bottle": starterData("Bình nước dạo chơi 350 ml", "Bình 350 ml màu xanh ngọc có máng uống liền thân và khóa chống rò. Tiện mang theo khi dạo phố hoặc đi xa.", "Khác", 109000, 24, "travel_bottle.jpg"),
+        "petstore-cat-collar": starterData("Vòng cổ mèo chuông cam", "Vòng vải màu cam san hô có chuông nhỏ và khóa nhả an toàn. Điều chỉnh vừa cổ, chừa khoảng hai ngón tay.", "Vòng cổ", 49000, 30, "cat_collar.jpg"),
+        "petstore-reflective-collar": starterData("Vòng cổ chó phản quang", "Vòng cổ xanh navy có đường phản quang, khóa gài và khoen kim loại để móc dây dắt. Phù hợp đi dạo buổi tối.", "Vòng cổ", 79000, 28, "reflective_collar.jpg"),
+        "petstore-sage-leash": starterData("Dây dắt xanh sage 1,5 m", "Dây dệt màu xanh sage dài 1,5 m, tay cầm mềm và móc xoay để giảm xoắn khi đi dạo.", "Dây dẫn", 99000, 26, "sage_leash.jpg"),
+        "petstore-bubble-backpack": starterData("Balo phi hành gia màu kem", "Balo vận chuyển thú cưng cỡ nhỏ, có cửa sổ trong và lỗ thoáng hai bên. Dùng khi đi quãng ngắn, tránh để thú cưng dưới nắng nóng.", "Balo", 459000, 12, "bubble_backpack.jpg"),
+        "petstore-feeding-bowl": starterData("Bát ăn đế chống trượt", "Bát màu ngà dễ vệ sinh, đáy bám mặt sàn. Dùng cho hạt, thức ăn ướt hoặc nước uống.", "Khác", 69000, 35, "feeding_bowl.jpg"),
+        "petstore-slicker-brush": starterData("Lược gỡ rối lông màu đào", "Lược chải lông cán màu đào, phù hợp gỡ rối nhẹ và lấy lông rụng. Chải xuôi theo chiều lông.", "Khác", 89000, 24, "slicker_brush.jpg"),
+        "petstore-kitten-kibble": starterData("Hạt cho mèo con 500 g", "Hạt cỡ nhỏ dành cho mèo con, túi 500 g. Chia khẩu phần theo hướng dẫn trên bao bì.", "Thức ăn", 89000, 38, "kitten-kibble.jpg"),
+        "petstore-chicken-dog-pate": starterData("Pate gà cho chó 100 g", "Pate gà mềm cho chó, hộp 100 g. Có thể trộn với hạt. Bảo quản lạnh phần còn lại sau khi mở.", "Thức ăn", 32000, 42, "chicken-dog-pate.jpg"),
+        "petstore-puppy-milk": starterData("Sữa bột chó con 200 g", "Sữa bột đóng hộp 200 g kèm muỗng đong. Pha theo tỷ lệ trên bao bì trước khi sử dụng.", "Thức uống", 139000, 22, "puppy-milk.jpg"),
+        "petstore-moon-cat-collar": starterData("Vòng cổ mèo mặt trăng", "Vòng cổ vải tím nhạt có mặt trăng nhỏ và khóa nhả nhanh. Dễ điều chỉnh theo vòng cổ.", "Vòng cổ", 59000, 27, "moon-cat-collar.jpg"),
+        "petstore-orange-reflective-leash": starterData("Dây dắt cam phản quang", "Dây dắt màu cam có sợi phản quang và móc xoay kim loại. Chiều dài 1,5 m.", "Dây dẫn", 119000, 24, "orange-reflective-leash.jpg"),
+        "petstore-retractable-leash": starterData("Dây dắt tự thu 3 m", "Dây dắt tự thu màu xanh ngọc, có tay cầm và nút khóa chiều dài. Dùng khi đi dạo.", "Dây dẫn", 159000, 20, "retractable-leash.jpg"),
+        "petstore-pink-mesh-backpack": starterData("Balo lưới hồng cho thú cưng", "Balo vải màu hồng có mặt lưới thông gió và quai đeo điều chỉnh. Phù hợp thú cưng nhỏ.", "Balo", 389000, 14, "pink-mesh-backpack.jpg"),
+        "petstore-slate-travel-backpack": starterData("Balo vận chuyển xám than", "Balo màu xám than có mặt lưới, khe thoáng và đệm lưng. Dùng để di chuyển quãng ngắn.", "Balo", 429000, 12, "slate-travel-backpack.jpg"),
+        "petstore-yellow-chew-ball": starterData("Bóng cao su vàng cho chó", "Bóng cao su có gân nổi để chơi ném và nhặt. Chọn kích thước vừa với thú cưng.", "Khác", 69000, 36, "yellow-chew-ball.jpg"),
+        "petstore-mint-water-fountain": starterData("Đài nước gốm xanh bạc hà", "Đài nước gốm tuần hoàn cho mèo với bát rộng. Vệ sinh bát và thay nước định kỳ.", "Khác", 379000, 11, "mint-water-fountain.jpg")
+      }.get(productId, null);
+    }
+    // END STARTER CATALOG
+
+    function exactStarter(productId, data) {
+      return signedIn() && productId.matches('^petstore-[a-z0-9-]+$')
+          && starterProduct(productId) == data;
+    }
+
+    function pendingOrder(status) {
+      return status in ['Đang chờ tiếp nhận', 'Chờ tiếp nhận', 'Chờ duyệt'];
+    }
+
+    function shippingOrder(status) {
+      return status in ['Đang vận chuyển', 'Đang giao'];
+    }
+
+    function stockReturn(productId) {
+      let orderId = request.resource.data.lastOrderId;
+      let before = get(orderPath(orderId)).data;
+      let after = getAfter(orderPath(orderId)).data;
+      return isAdmin() && pendingOrder(before.status) && after.status == 'Đã hủy'
+          && before.productIds.hasAny([productId])
+          && changed().hasOnly(['stock', 'lastOrderId'])
+          && between(request.resource.data.stock, 0, 1000000)
+          && request.resource.data.stock == resource.data.stock + before.items[productId].quantity;
+    }
+
+    function stockSale(productId) {
+      let orderId = request.resource.data.lastOrderId;
+      let order = getAfter(orderPath(orderId)).data;
+      return signedIn()
+          && changed().hasOnly(['stock', 'lastOrderId'])
+          && !exists(orderPath(orderId))
+          && order.ownerUid == request.auth.uid
+          && order.productIds.hasAny([productId])
+          && resource.data.get('active', true) == true
+          && between(request.resource.data.stock, 0, resource.data.stock)
+          && resource.data.stock - request.resource.data.stock == order.items[productId].quantity;
+    }
+
+    match /Products/{productId} {
+      allow read: if signedIn();
+      allow create: if exactStarter(productId, request.resource.data)
+          || (isAdmin() && validProduct(request.resource.data) && image(request.resource.data.imageUrl)
+              && !request.resource.data.keys().hasAny(['lastOrderId']));
+      allow update: if (request.resource.data.keys().hasAny(['lastOrderId'])
+          && exists(orderPath(request.resource.data.lastOrderId)) && stockReturn(productId)) || (changed().hasAny(['lastOrderId']) ? stockSale(productId)
+          : (isAdmin() && validProduct(request.resource.data)
+              && (!changed().hasAny(['imageUrl']) || image(request.resource.data.imageUrl))));
+    }
+
+    function validVoucher(data, code) {
+      return data.keys().hasOnly(['code', 'description', 'discountValue', 'minSubtotal',
+          'maxUsage', 'currentUsage', 'active', 'lastOrderId'])
+          && code.matches('^[A-Z0-9_-]{3,24}$')
+          && data.code == code
+          && optionalText(data, 'description', 240)
+          && between(data.discountValue, 1, 100000000)
+          && between(data.minSubtotal, 0, 100000000)
+          && between(data.maxUsage, 1, 1000000)
+          && between(data.currentUsage, 0, data.maxUsage)
+          && data.active is bool
+          && optionalText(data, 'lastOrderId', 128);
+    }
+
+    function voucherReturn(code) {
+      let orderId = request.resource.data.lastOrderId;
+      let before = get(orderPath(orderId)).data;
+      let after = getAfter(orderPath(orderId)).data;
+      return isAdmin() && pendingOrder(before.status) && after.status == 'Đã hủy'
+          && before.voucherCode == code
+          && changed().hasOnly(['currentUsage', 'lastOrderId'])
+          && resource.data.currentUsage > 0
+          && request.resource.data.currentUsage == resource.data.currentUsage - 1;
+    }
+
+    function voucherUse(code) {
+      let orderId = request.resource.data.lastOrderId;
+      let order = getAfter(orderPath(orderId)).data;
+      return signedIn()
+          && changed().hasOnly(['currentUsage', 'lastOrderId'])
+          && !exists(orderPath(orderId))
+          && order.ownerUid == request.auth.uid
+          && order.voucherCode == code
+          && exists(/databases/$(database)/documents/Users/$(request.auth.uid)/OwnedVouchers/$(code))
+          && resource.data.active == true
+          && resource.data.currentUsage < resource.data.maxUsage
+          && request.resource.data.currentUsage == resource.data.currentUsage + 1;
+    }
+
+    match /Vouchers/{code} {
+      allow get: if signedIn();
+      allow list: if isAdmin();
+      allow create: if isAdmin() && validVoucher(request.resource.data, code)
+          && request.resource.data.currentUsage == 0 && !request.resource.data.keys().hasAny(['lastOrderId']);
+      allow update: if (request.resource.data.keys().hasAny(['lastOrderId'])
+          && exists(orderPath(request.resource.data.lastOrderId)) && voucherReturn(code)) || (changed().hasAny(['lastOrderId']) ? voucherUse(code)
+          : (isAdmin() && validVoucher(request.resource.data, code)
+              && request.resource.data.currentUsage == resource.data.currentUsage));
+    }
+
+    function lineTotal(orderId, data, index) {
+      return index < data.productIds.size() ? verifiedLine(orderId, data, data.productIds[index]) : 0;
+    }
+
+    function verifiedLine(orderId, data, id) {
+      let line = data.items[id];
+      let product = getAfter(productPath(id)).data;
+      return id is string && id.matches('^[A-Za-z0-9_-]{1,128}$')
+          && line.keys().hasOnly(['productName', 'price', 'quantity'])
+          && product.lastOrderId == orderId
+          && line.productName == product.name
+          && line.price == product.price
+          && between(line.price, 1, 100000000)
+          && between(line.quantity, 1, 9999)
+          ? line.quantity * line.price : -1;
+    }
+
+    function allowedDiscount(orderId, data) {
+      return data.voucherCode == '' ? data.discountAmount == 0 : validDiscount(orderId, data);
+    }
+
+    function validDiscount(orderId, data) {
+      let voucher = getAfter(voucherPath(data.voucherCode)).data;
+      let total = data.subTotal + data.shipFee;
+      return data.voucherCode.matches('^[A-Z0-9_-]{3,24}$')
+          && voucher.lastOrderId == orderId
+          && data.subTotal >= voucher.minSubtotal
+          && data.discountAmount == (voucher.discountValue < total ? voucher.discountValue : total);
+    }
+
+    function deliveryMatches(data) {
+      let profile = get(userPath(request.auth.uid)).data;
+      return data.recipientName == profile.name && data.phone == profile.phone
+          && data.address == profile.address && data.shipFee == profile.shipFee;
+    }
+
+    function orderAmounts(orderId, data) {
+      let a = lineTotal(orderId, data, 0);
+      let b = lineTotal(orderId, data, 1);
+      let c = lineTotal(orderId, data, 2);
+      let d = lineTotal(orderId, data, 3);
+      let e = lineTotal(orderId, data, 4);
+      return a >= 0 && b >= 0 && c >= 0 && d >= 0 && e >= 0
+          && data.subTotal == a + b + c + d + e
+          && data.totalAmount == data.subTotal + data.shipFee - data.discountAmount
+          && allowedDiscount(orderId, data);
+    }
+
+    function newOrder(orderId, data) {
+      return owns(data.ownerUid)
+          && data.keys().hasOnly(['ownerUid', 'recipientName', 'phone', 'address', 'status', 'createdAt',
+              'subTotal', 'shipFee', 'discountAmount', 'totalAmount', 'voucherCode', 'productIds', 'items'])
+          && data.status == 'Đang chờ tiếp nhận' && data.createdAt == request.time
+          && bounded(data.recipientName, 100) && data.recipientName.size() > 0
+          && data.phone is string && data.phone.matches('^0[0-9]{9}$')
+          && bounded(data.address, 512) && data.address.size() > 0
+          && data.shipFee in [26000, 30000, 36000, 40000]
+          && data.items is map && data.productIds is list
+          && data.productIds.size() >= 1 && data.productIds.size() <= 5
+          && data.productIds.toSet().size() == data.productIds.size()
+          && data.items.size() == data.productIds.size()
+          && data.items.keys().hasOnly(data.productIds)
+          && deliveryMatches(data) && orderAmounts(orderId, data);
+    }
+
+    function restoredLine(orderId, data, index) {
+      return index >= data.productIds.size() || stockRestored(orderId, data, data.productIds[index]);
+    }
+
+    function stockRestored(orderId, data, productId) {
+      let before = get(productPath(productId)).data;
+      let after = getAfter(productPath(productId)).data;
+      return after.lastOrderId == orderId
+          && after.stock == before.stock + data.items[productId].quantity;
+    }
+
+    function voucherRestored(orderId, code) {
+      let before = get(voucherPath(code)).data;
+      let after = getAfter(voucherPath(code)).data;
+      return before.currentUsage > 0 && after.currentUsage == before.currentUsage - 1
+          && after.lastOrderId == orderId;
+    }
+
+    function cancelledOrder(orderId, data) {
+      return pendingOrder(data.status) && request.resource.data.status == 'Đã hủy'
+          && restoredLine(orderId, data, 0) && restoredLine(orderId, data, 1)
+          && restoredLine(orderId, data, 2) && restoredLine(orderId, data, 3)
+          && restoredLine(orderId, data, 4)
+          && (data.voucherCode == '' || voucherRestored(orderId, data.voucherCode));
+    }
+
+    match /Orders/{orderId} {
+      allow get: if signedIn() && (resource == null || owns(resource.data.ownerUid) || isAdmin());
+      allow list: if owns(resource.data.ownerUid) || isAdmin();
+      allow create: if signedIn() && newOrder(orderId, request.resource.data);
+      allow update: if isAdmin() && changed().hasOnly(['status'])
+          && ((pendingOrder(resource.data.status) && request.resource.data.status == 'Đang vận chuyển')
+              || (shippingOrder(resource.data.status) && request.resource.data.status == 'Đã giao')
+              || cancelledOrder(orderId, resource.data));
+    }
+
+    function validPet(data) {
+      return data.keys().hasOnly(['ownerUid', 'petName', 'petBreed', 'petAge', 'medicalHistory',
+          'branchName', 'sendMethod', 'postCareMethod', 'foodType', 'foodPrice', 'startDate', 'endDate',
+          'imageUrl', 'distance', 'totalCost', 'status'])
+          && bounded(data.petName, 100) && data.petName.size() > 0
+          && bounded(data.petBreed, 100) && data.petBreed.size() > 0
+          && between(data.petAge, 0, 100)
+          && optionalText(data, 'medicalHistory', 3000)
+          && bounded(data.branchName, 160)
+          && bounded(data.sendMethod, 80) && bounded(data.postCareMethod, 80)
+          && optionalText(data, 'foodType', 300)
+          && data.foodPrice is number && data.foodPrice >= 0
+          && bounded(data.startDate, 32) && bounded(data.endDate, 32)
+          && data.distance is number && data.distance >= -1
+          && data.totalCost is number && data.totalCost >= 0
+          && image(data.imageUrl);
+    }
+
+    function pickupState(data) {
+      return data.get('earlyPickupState', '');
+    }
+
+    function pickupId(data) {
+      return data.get('earlyPickupRequestId', '');
+    }
+
+    function ownerRequestsPickup(before, after) {
+      return before.status == 'đang chăm sóc'
+          && pickupState(before) in ['', 'declined']
+          && pickupState(after) == 'requested'
+          && pickupId(after) != pickupId(before)
+          && pickupId(after) is string
+          && pickupId(after).matches('^[A-Za-z0-9_-]{1,80}$')
+          && changed().hasOnly(['earlyPickupState', 'earlyPickupRequestId']);
+    }
+
+    function adminReviewsPickup(before, after) {
+      return before.status == 'đang chăm sóc' && pickupState(before) == 'requested'
+          && changed().hasOnly(['status', 'earlyPickupState'])
+          && ((pickupState(after) == 'approved' && after.status == 'đã hoàn tất')
+              || (pickupState(after) == 'declined' && after.status == 'đang chăm sóc'));
+    }
+
+    match /pet_records/{recordId} {
+      allow get: if signedIn() && (resource == null || owns(resource.data.ownerUid) || isAdmin());
+      allow list: if isAdmin() || owns(resource.data.ownerUid);
+      allow create: if owns(request.resource.data.ownerUid)
+          && request.resource.data.status == 'đang chờ tiếp nhận' && validPet(request.resource.data);
+      allow update: if (owns(resource.data.ownerUid) && owns(request.resource.data.ownerUid)
+              && ((resource.data.status == 'đang chờ tiếp nhận'
+                      && request.resource.data.status == 'đang chờ tiếp nhận' && validPet(request.resource.data))
+                  || ownerRequestsPickup(resource.data, request.resource.data)))
+          || (isAdmin()
+              && (adminReviewsPickup(resource.data, request.resource.data)
+                  || (changed().hasOnly(['status'])
+                      && ((resource.data.status == 'đang chờ tiếp nhận'
+                              && request.resource.data.status in ['đang chăm sóc', 'bị từ chối'])
+                          || (resource.data.status == 'đang chăm sóc'
+                              && pickupState(resource.data) != 'requested'
+                              && request.resource.data.status == 'đã hoàn tất')))));
+      allow delete: if owns(resource.data.ownerUid) && resource.data.status == 'đang chờ tiếp nhận';
+    }
+
+    function validNotification(data) {
+      return data.keys().hasOnly(['kind', 'relatedId', 'subject', 'createdAt', 'read'])
+          && bounded(data.kind, 32)
+          && data.relatedId is string && data.relatedId.matches('^[A-Za-z0-9_-]{1,128}$')
+          && bounded(data.subject, 128) && data.subject.size() > 0
+          && data.createdAt == request.time
+          && data.read == false;
+    }
+
+    match /Announcements/{announcementId} {
+      allow read: if isAdmin();
+      allow create: if isAdmin()
+          && announcementId.matches('^[A-Za-z0-9_-]{1,128}$')
+          && request.resource.data.keys().hasAll(['title', 'body', 'createdBy', 'createdAt', 'status'])
+          && request.resource.data.keys().hasOnly(['title', 'body', 'createdBy', 'createdAt', 'status'])
+          && bounded(request.resource.data.title, 80) && request.resource.data.title.size() > 0
+          && bounded(request.resource.data.body, 500) && request.resource.data.body.size() > 0
+          && request.resource.data.createdBy == request.auth.uid
+          && request.resource.data.createdAt == request.time
+          && request.resource.data.status == 'queued';
+    }
+
+    function eventKey(data) {
+      return data.relatedId + ':' + data.kind;
+    }
+
+    function careNotification(uid, eventId, data) {
+      let before = get(petPath(data.relatedId)).data;
+      let after = getAfter(petPath(data.relatedId)).data;
+      return before.ownerUid == uid && after.ownerUid == uid && after.petName == data.subject
+          && ((eventId == eventKey(data)
+                && ((before.status == 'đang chờ tiếp nhận'
+                        && ((data.kind == 'care_accepted' && after.status == 'đang chăm sóc')
+                            || (data.kind == 'care_rejected' && after.status == 'bị từ chối')))
+                    || (data.kind == 'care_completed' && before.status == 'đang chăm sóc'
+                        && pickupState(before) != 'requested' && after.status == 'đã hoàn tất')))
+              || (before.status == 'đang chăm sóc' && pickupState(before) == 'requested'
+                  && pickupId(after) == pickupId(before)
+                  && eventId == eventKey(data) + ':' + pickupId(before)
+                  && ((data.kind == 'pickup_approved' && pickupState(after) == 'approved'
+                        && after.status == 'đã hoàn tất')
+                      || (data.kind == 'pickup_declined' && pickupState(after) == 'declined'
+                          && after.status == 'đang chăm sóc'))));
+    }
+
+    function orderNotification(uid, eventId, data) {
+      let before = get(orderPath(data.relatedId)).data;
+      let after = getAfter(orderPath(data.relatedId)).data;
+      return before.ownerUid == uid && after.ownerUid == uid && data.subject == data.relatedId
+          && eventId == eventKey(data)
+          && ((data.kind == 'order_shipping' && pendingOrder(before.status)
+                && after.status == 'Đang vận chuyển')
+              || (data.kind == 'order_delivered' && shippingOrder(before.status)
+                  && after.status == 'Đã giao')
+              || (data.kind == 'order_cancelled' && pendingOrder(before.status) && after.status == 'Đã hủy'));
+    }
+
+    function validUserNotification(uid, eventId, data) {
+      return data.kind in ['order_shipping', 'order_delivered', 'order_cancelled']
+          ? orderNotification(uid, eventId, data) : careNotification(uid, eventId, data);
+    }
+
+    function adminNotification(eventId, data) {
+      let after = getAfter(petPath(data.relatedId)).data;
+      return owns(after.ownerUid) && after.petName == data.subject
+          && ((data.kind == 'care_created' && !exists(petPath(data.relatedId))
+                  && after.status == 'đang chờ tiếp nhận' && eventId == eventKey(data))
+              || (data.kind == 'pickup_requested'
+                  && after.status == 'đang chăm sóc' && pickupState(after) == 'requested'
+                  && pickupId(after) != pickupId(get(petPath(data.relatedId)).data)
+                  && eventId == eventKey(data) + ':' + pickupId(after)));
+    }
+
+    match /AdminNotifications/{eventId} {
+      allow read: if isAdmin();
+      allow create: if signedIn() && validNotification(request.resource.data)
+          && adminNotification(eventId, request.resource.data);
+      allow update: if isAdmin() && changed().hasOnly(['read'])
+          && request.resource.data.read == true;
+    }
+  }
+}
